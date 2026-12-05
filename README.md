@@ -1,0 +1,22 @@
+# Reconstruction: Recovering Lost Human Knowledge
+
+An evidence-led research project to recover neglected, incomplete, or inaccessible human intellectual work and test its relevance using modern methods. A reconstruction is not an authentic recovered document unless the original is actually located.
+
+## Active investigations
+
+| ID | Subject | Status |
+| --- | --- | --- |
+| REC-001 | John Scott's apparently unpublished 1863 work on reproduction and inheritance | Source audit and mathematical baseline |
+
+See [REC-001 research note](research/REC-001-john-scott.md) and [executable model](research/rec001_model.js).
+
+## Research policy
+
+- Identify original sources by date, stable identifier, provenance, and precise location within the source. Separate original testimony from editorial annotation.
+- Distinguish documented facts, reconstructed claims, modern analogues, and speculation. Never invent missing manuscript language or evidence.
+- Search for related publications, negative results and subsequent scholarship before claiming novelty.
+- Record counterevidence, failed reproductions and uncertainty. Treat attribution and replication as distinct questions.
+- Preserve reproducible methods and data provenance; avoid copying archive text or images in bulk without checking reuse rights.
+- Prefer small, falsifiable investigations. Close exhausted lines explicitly and retain a record rather than perpetually extending them.
+
+Initial scope: historical science, mathematics, art, literature, music, and other human records. Research notes are working documents, not peer-reviewed discoveries. Established results are controls, not novel contributions.
