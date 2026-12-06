@@ -10,6 +10,9 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-001B | Darwin's 1865 replication of Scott's colored-primrose trials | Recovered color-stratified counts; candidate Table 32 discrepancies |
 | REC-001C | Scott's published 1867 Verbascum experiments | Facsimile audit; endpoint reversals and conflicting printed counts |
 | REC-001D | Scott's 1864 Primula physiological-species argument | Tables V–VII transcribed; three endpoint reversals; self-fertility corroborated, isolation unsupported |
+| REC-002 | Peirce and Jastrow's 1885 confidence and discrimination experiments | Second-group table transcribed; selective accuracy and matched AUC pilot |
+
+See [REC-002 confidence audit](research/REC-002-peirce-jastrow-confidence.md) and [reproducible calculations](research/rec002_confidence.js).
 
 See [REC-001 research note](research/REC-001-john-scott.md) and [executable model](research/rec001_model.js).
 
