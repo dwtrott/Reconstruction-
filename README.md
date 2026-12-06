@@ -26,6 +26,9 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-009 | Ebbinghaus's forgetting curve and 2015 replication | 69 time pairs checked; repetition counts reproduce Table 3; measurement sensitivity; prior independent discussion |
 | REC-009B | Ebbinghaus's 1885 trial-level tables | 163 tests transcribed; correction-sensitive 24h contrast; candidate one-hour aggregate mismatch; facsimile verification completed in REC-009C |
 | REC-009C | Ebbinghaus 1885 facsimile verification | Three printed inconsistencies verified; constrained one-cell repair hypothesis; five digital readings resolved; pause pending 1880 manuscript |
+| REC-010 | Franklin's 1775 and 1776 Atlantic voyage records | 82 temperatures transcribed; two coordinate conflicts and conditional geographic reconstruction |
+
+See [REC-010 voyage audit](research/REC-010-franklin-voyages.md) and [executable audit](research/rec010_franklin.js).
 
 See [REC-009C facsimile audit](research/REC-009C-ebbinghaus-facsimile.md) and [executable audit](research/rec009c_facsimile.js).
 
