@@ -24,6 +24,9 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-008B | French pitch standard physical copies | 12 copies transcribed; published means reproduced; retrospective matched correction and candidate Munich cross-entry discrepancy |
 | REC-008C | Munich fork conflicting numerical records | Printed discrepancy verified; rounding constraints split into two internally consistent branches; 1881 correction unavailable |
 | REC-009 | Ebbinghaus's forgetting curve and 2015 replication | 69 time pairs checked; repetition counts reproduce Table 3; measurement sensitivity; prior independent discussion |
+| REC-009B | Ebbinghaus's 1885 trial-level tables | 163 tests transcribed; correction-sensitive 24h contrast; candidate one-hour aggregate mismatch; facsimile verification pending |
+
+See [REC-009B historical corrections](research/REC-009B-ebbinghaus-corrections.md) and [executable audit](research/rec009b_ebbinghaus.js).
 
 See [REC-009 savings audit](research/REC-009-memory-savings.md) and [executable audit](research/rec009_savings.js).
 
