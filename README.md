@@ -15,6 +15,9 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-003 | Newcomb's 1881 recursive ratio argument | Completed pilot; 19 printed probabilities verified; precise weak-convergence criterion and finite-depth counterexample; established theory |
 | REC-004 | Eunice Foote's 1856 thermal experiments | Completed pilot; 60 cells visually verified; shade contrasts and constructive heat-input nonidentification |
 | REC-005 | Martha Ballard's first two diary months (1785) | Transcription pilot; 58 entries, weather-reporting discontinuity, location-stratified audit and precipitation bounds |
+| REC-006 | August 1816 frost reports and temperature records | Cross-record pilot; 12 paired readings, threshold misses both explicit frost notes; three external source chains provisional |
+
+See [REC-006 frost reconciliation](research/REC-006-1816-frost-reconciliation.md) and [executable audit](research/rec006_frost.js).
 
 See [REC-005 diary coverage audit](research/REC-005-ballard-weather-coverage.md) and [executable coding and audit](research/rec005_ballard.js).
 
