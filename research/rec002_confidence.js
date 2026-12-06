@@ -29,7 +29,7 @@ function audit(){
  const crossAuc=(combined.concordant-sum(results.map(r=>r.concordant)))/(combined.pairs-sum(results.map(r=>r.pairs)));
  check(results.every(r=>r.zeroAccuracy>0.5),'zero rating above half');
  check(results.every(r=>r.curves[1].accuracy>r.curves[0].accuracy),'selective accuracy improves');
- // Exact one-channel counterexample. Signed evidence E takes four equally probable
+ // Exact one-channel counterexample. Signed evidence E takes four possible
  // values under stimulus +: -2,-1,+1,+2 with probabilities below; reflect for stimulus -.
  // Answer sign(E); confidence zero iff |E|=1. No second discrimination channel.
  const singleChannel={negativeStrong:0.05,negativeWeak:0.15,positiveWeak:0.35,positiveStrong:0.45};
