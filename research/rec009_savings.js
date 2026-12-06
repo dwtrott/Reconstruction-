@@ -371,6 +371,18 @@ function audit(rows) {
   return {delay:labels[i],n:r.length,L,R,mean,pooled,table2:printed2[i],table3:printed3[i],historical:hist[i],delta3:printed3[i]-pooled,table3OutsideRange:printed3[i]<Math.min(...q)||printed3[i]>Math.max(...q)};
  });
  assert(checks===69,"69 entries");
- return {checks,out};
+
+ // Repetition averages, Table 1, visually checked p.8.
+ const reps=[[30.77,16.26],[30.64,19.22],[31.07,22.48],[31.22,21.33],[31.42,24.19],[31.21,25.97],[29.44,28.23]];
+ const comparisons=out.map((d,i)=>{
+  const [a,b]=reps[i], v=1-b/a;
+  assert(Math.abs(v-d.table3)<.0005,"Table 3 repetition reconstruction");
+  // Ordinary three-decimal comparison; six-day 0 is exceptional formatting.
+  assert((Math.abs(d.pooled-d.table2)<.0005)===(i!==5),"Table 2 pooled reconstruction");
+  assert(Math.abs(d.pooled-d.table3)>.0005 && Math.abs(d.mean-d.table3)>.0005,"Table 3 differs from time estimators");
+  return {...d, repetitionSavings:v};
+ });
+ return {checks,repetitionChecks:7,comparisons};
+
 }
 console.log(JSON.stringify(audit(rows),null,2));
