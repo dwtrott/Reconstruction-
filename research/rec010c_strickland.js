@@ -26,11 +26,11 @@ function audit() {
   assert.deepEqual(bounds(60,true),[0.6,0.8]);
   assert.deepEqual(bounds(40,true),[0.4,0.6]);
   assert.deepEqual(bounds(30,true),[0,0.2]);
-  // Alternative timing rule: only two positive episodes if next-day confirmation excluded;
-  // here mark the Aug 26/27 episode unknown (not negative), retaining fixed denominator.
-  const sameDayConservative=[2/5,5/5];
+  // Sensitivity: remove only the August 26/27 positive label because of delayed confirmation.
+  // September 7/8 also includes a delay, so this is NOT a general same-day restriction.
+  const augustDelayedLabelUnknown=[2/5,5/5];
   assert.equal(78-63,15);
-  return {cooling,changes,episodes,threshold60:bounds(60),threshold60AdequateCast:bounds(60,true),threshold40AdequateCast:bounds(40,true),threshold30AdequateCast:bounds(30,true),sameDayConservative,reportedVerticalContrastF:15};
+  return {cooling,changes,episodes,threshold60:bounds(60),threshold60AdequateCast:bounds(60,true),threshold40AdequateCast:bounds(40,true),threshold30AdequateCast:bounds(30,true),augustDelayedLabelUnknown,reportedVerticalContrastF:15};
 }
 if (require.main===module) console.log(JSON.stringify(audit(),null,2));
 module.exports={audit};
