@@ -9,12 +9,15 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-001 | John Scott's apparently unpublished 1863 work on reproduction and inheritance | Source audit and mathematical baseline |
 | REC-001B | Darwin's 1865 replication of Scott's colored-primrose trials | Recovered color-stratified counts; candidate Table 32 discrepancies |
 | REC-001C | Scott's published 1867 Verbascum experiments | Facsimile audit; endpoint reversals and conflicting printed counts |
+| REC-001D | Scott's 1864 Primula physiological-species argument | Tables V–VII transcribed; three endpoint reversals; self-fertility corroborated, isolation unsupported |
 
 See [REC-001 research note](research/REC-001-john-scott.md) and [executable model](research/rec001_model.js).
 
 See [REC-001B archival data audit](research/REC-001B-primrose-replication.md) and [reproducible calculations](research/rec001_replication.js).
 
 See [REC-001C endpoint audit](research/REC-001C-verbascum-endpoints.md) and [reproducible calculations](research/rec001_verbascum.js).
+
+See [REC-001D Primula audit](research/REC-001D-primula1864.md) and [reproducible calculations](research/rec001_primula1864.js).
 
 ## Research policy
 
