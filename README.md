@@ -27,7 +27,6 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-009B | Ebbinghaus's 1885 trial-level tables | 163 tests transcribed; correction-sensitive 24h contrast; candidate one-hour aggregate mismatch; facsimile verification completed in REC-009C |
 | REC-009C | Ebbinghaus 1885 facsimile verification | Three printed inconsistencies verified; constrained one-cell repair hypothesis; five digital readings resolved; pause pending 1880 manuscript |
 | REC-010 | Franklin's 1775 and 1776 Atlantic voyage records | 82 temperatures transcribed; two coordinate conflicts and conditional geographic reconstruction |
-
 | REC-010B | Williams's 1790 thermometric navigation | 26 paired sounding records; rank audit; deterministic depth-recovery error bound; two no-bottom attempts |
 
 See [REC-010B sounding audit](research/REC-010B-williams-soundings.md) and [executable audit](research/rec010b_williams.js).
