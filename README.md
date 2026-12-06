@@ -14,6 +14,9 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-002B | Peirce–Jastrow balanced-deck design and signed errors | Daily/signed counts reconciled; conflicting confidence counts; feedback benchmark |
 | REC-003 | Newcomb's 1881 recursive ratio argument | Completed pilot; 19 printed probabilities verified; precise weak-convergence criterion and finite-depth counterexample; established theory |
 | REC-004 | Eunice Foote's 1856 thermal experiments | Completed pilot; 60 cells visually verified; shade contrasts and constructive heat-input nonidentification |
+| REC-005 | Martha Ballard's first two diary months (1785) | Transcription pilot; 58 entries, weather-reporting discontinuity, location-stratified audit and precipitation bounds |
+
+See [REC-005 diary coverage audit](research/REC-005-ballard-weather-coverage.md) and [executable coding and audit](research/rec005_ballard.js).
 
 See [REC-004 temperature audit](research/REC-004-foote-heat-identification.md) and [executable reconstruction](research/rec004_foote.js).
 
