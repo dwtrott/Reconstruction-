@@ -16,7 +16,10 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-004 | Eunice Foote's 1856 thermal experiments | Completed pilot; 60 cells visually verified; shade contrasts and constructive heat-input nonidentification |
 | REC-005 | Martha Ballard's first two diary months (1785) | Transcription pilot; 58 entries, weather-reporting discontinuity, location-stratified audit and precipitation bounds |
 | REC-006 | August 1816 frost reports and temperature records | Cross-record pilot; 12 paired readings, threshold misses both explicit frost notes; three external source chains provisional |
-| REC-007 | Vermont's first federal census (1791) | Seven county totals reconciled across editions; 84-person residual unresolved; classification caveat |
+| REC-007 | Vermont's first federal census (1791) | Seven county totals reconciled across editions; 84-person residual localized in REC-007B; classification caveat |
+| REC-007B | Vermont census across 1793, 1872 and 1907 | County-level reconciliation; 77 of 84 net difference in Addison and Bennington; four town leads |
+
+See [REC-007B three-edition reconciliation](research/REC-007B-vermont-three-editions.md) and [executable audit](research/rec007b_vermont.js).
 
 See [REC-007 census reconciliation](research/REC-007-vermont-census-reconciliation.md) and [executable audit](research/rec007_vermont.js).
 
