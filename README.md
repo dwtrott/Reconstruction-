@@ -13,6 +13,9 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-002 | Peirce and Jastrow's 1885 confidence and discrimination experiments | Second-group table transcribed; selective accuracy and matched AUC pilot |
 | REC-002B | Peirce–Jastrow balanced-deck design and signed errors | Daily/signed counts reconciled; conflicting confidence counts; feedback benchmark |
 | REC-003 | Newcomb's 1881 recursive ratio argument | Completed pilot; 19 printed probabilities verified; precise weak-convergence criterion and finite-depth counterexample; established theory |
+| REC-004 | Eunice Foote's 1856 thermal experiments | Completed pilot; 60 cells visually verified; shade contrasts and constructive heat-input nonidentification |
+
+See [REC-004 temperature audit](research/REC-004-foote-heat-identification.md) and [executable reconstruction](research/rec004_foote.js).
 
 See [REC-003 ratio reconstruction](research/REC-003-newcomb-ratio-mixing.md) and [executable Python audit](research/rec003_newcomb.py).
 
