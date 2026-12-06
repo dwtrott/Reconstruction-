@@ -23,6 +23,9 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-008 | Ellis's 1880 musical-pitch calibration | Completed pilot; 18 comparison rows, correction factor and rounding audit; candidate fifth-harmonic discrepancy; established history |
 | REC-008B | French pitch standard physical copies | 12 copies transcribed; published means reproduced; retrospective matched correction and candidate Munich cross-entry discrepancy |
 | REC-008C | Munich fork conflicting numerical records | Printed discrepancy verified; rounding constraints split into two internally consistent branches; 1881 correction unavailable |
+| REC-009 | Ebbinghaus's forgetting curve and 2015 replication | 69 time pairs checked; repetition counts reproduce Table 3; measurement sensitivity; prior independent discussion |
+
+See [REC-009 savings audit](research/REC-009-memory-savings.md) and [executable audit](research/rec009_savings.js).
 
 See [REC-008C Munich redundancy audit](research/REC-008C-munich-redundancy.md) and [executable audit](research/rec008c_pitch_redundancy.js).
 
