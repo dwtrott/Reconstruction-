@@ -20,6 +20,9 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-007B | Vermont census across 1793, 1872 and 1907 | County-level reconciliation; 77 of 84 net difference in Addison and Bennington; four town leads |
 | REC-007C | Vermont census household illegibility | Four town category vectors verified; explicit marked fields; conditional inverse problem, household sums open |
 | REC-007D | Vermont census small-town controls and omission bounds | Two complete control towns; New Haven and Pownal marked-cell leads; conditional residual bound; pause pending better images |
+| REC-008 | Ellis's 1880 musical-pitch calibration | Completed pilot; 18 comparison rows, correction factor and rounding audit; candidate fifth-harmonic discrepancy; established history |
+
+See [REC-008 pitch calibration](research/REC-008-ellis-pitch-calibration.md) and [executable audit](research/rec008_ellis.js).
 
 See [REC-007D control audit](research/REC-007D-vermont-controls.md) and [executable Python audit](research/rec007d.py).
 
