@@ -30,7 +30,6 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-010B | Williams's 1790 thermometric navigation | 26 paired sounding records; rank audit; deterministic depth-recovery error bound; two no-bottom attempts |
 | REC-010C | Strickland's 1794–95 thermometric navigation | Provisional prose audit; six cooling values, five selected warning episodes; change selection and verification bounds |
 | REC-010D | Hamilton's 1799–1817 Atlantic observations | Counterevidence attributed; provisional wind aggregate check; 24 retained within-voyage transitions audited |
-
 | REC-011 | Smeaton's 1759 undershot waterwheel experiments | 27 sets cross-checked across printings; denominator sensitivity, arithmetic conflicts, exploratory group holdout |
 
 See [REC-011 waterwheel audit](research/REC-011-smeaton-waterwheels.md) and [executable audit](research/rec011_smeaton.js).
