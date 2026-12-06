@@ -21,7 +21,6 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-007C | Vermont census household illegibility | Four town category vectors verified; explicit marked fields; conditional inverse problem, household sums open |
 | REC-007D | Vermont census small-town controls and omission bounds | Two complete control towns; New Haven and Pownal marked-cell leads; conditional residual bound; pause pending better images |
 | REC-008 | Ellis's 1880 musical-pitch calibration | Completed pilot; 18 comparison rows, correction factor and rounding audit; candidate fifth-harmonic discrepancy; established history |
-
 | REC-008B | French pitch standard physical copies | 12 copies transcribed; published means reproduced; retrospective matched correction and candidate Munich cross-entry discrepancy |
 
 See [REC-008B French pitch standard](research/REC-008B-french-pitch-standard.md) and [executable audit](research/rec008b_pitch_standard.js).
