@@ -31,6 +31,9 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-010C | Strickland's 1794–95 thermometric navigation | Provisional prose audit; six cooling values, five selected warning episodes; change selection and verification bounds |
 | REC-010D | Hamilton's 1799–1817 Atlantic observations | Counterevidence attributed; provisional wind aggregate check; 24 retained within-voyage transitions audited |
 | REC-011 | Smeaton's 1759 undershot waterwheel experiments | 27 sets cross-checked across printings; denominator sensitivity, arithmetic conflicts, exploratory group holdout |
+| REC-011B | Smeaton's 1759 overshot waterwheel experiments | 16 sets across two printings; full-boundary comparison with 27 undershot sets; printed-ratio and power discrepancies |
+
+See [REC-011B overshot audit](research/REC-011B-smeaton-overshot.md) and [executable audit](research/rec011b_overshot.js).
 
 See [REC-011 waterwheel audit](research/REC-011-smeaton-waterwheels.md) and [executable audit](research/rec011_smeaton.js).
 
