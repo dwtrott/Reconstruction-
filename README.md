@@ -29,6 +29,9 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-010 | Franklin's 1775 and 1776 Atlantic voyage records | 82 temperatures transcribed; two coordinate conflicts and conditional geographic reconstruction |
 | REC-010B | Williams's 1790 thermometric navigation | 26 paired sounding records; rank audit; deterministic depth-recovery error bound; two no-bottom attempts |
 | REC-010C | Strickland's 1794–95 thermometric navigation | Provisional prose audit; six cooling values, five selected warning episodes; change selection and verification bounds |
+| REC-010D | Hamilton's 1799–1817 Atlantic observations | Counterevidence attributed; provisional wind aggregate check; 24 retained within-voyage transitions audited |
+
+See [REC-010D counterevidence audit](research/REC-010D-hamilton-counterevidence.md) and [executable audit](research/rec010d_hamilton.js).
 
 See [REC-010C verification audit](research/REC-010C-strickland-verification.md) and [executable audit](research/rec010c_strickland.js).
 
