@@ -12,6 +12,9 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-001D | Scott's 1864 Primula physiological-species argument | Tables V–VII transcribed; three endpoint reversals; self-fertility corroborated, isolation unsupported |
 | REC-002 | Peirce and Jastrow's 1885 confidence and discrimination experiments | Second-group table transcribed; selective accuracy and matched AUC pilot |
 | REC-002B | Peirce–Jastrow balanced-deck design and signed errors | Daily/signed counts reconciled; conflicting confidence counts; feedback benchmark |
+| REC-003 | Newcomb's 1881 recursive ratio argument | Completed pilot; 19 printed probabilities verified; precise weak-convergence criterion and finite-depth counterexample; established theory |
+
+See [REC-003 ratio reconstruction](research/REC-003-newcomb-ratio-mixing.md) and [executable Python audit](research/rec003_newcomb.py).
 
 See [REC-002B balanced-deck audit](research/REC-002B-balanced-deck-audit.md) and [executable reconstruction](research/rec002_deck_audit.js).
 
