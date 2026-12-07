@@ -33,8 +33,10 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-011 | Smeaton's 1759 undershot waterwheel experiments | 27 sets cross-checked across printings; denominator sensitivity, arithmetic conflicts, exploratory group holdout |
 | REC-011B | Smeaton's 1759 overshot waterwheel experiments | 16 sets across two printings; full-boundary comparison with 27 undershot sets; printed-ratio and power discrepancies |
 | REC-011C | Smeaton's specimen load sweep | Eight running points and stall cross-checked; objective-dependent maximum and conditional friction threshold |
-
 | REC-012 | Cavendish's 1773 and 1781 electrical tube comparisons | Secondary-transcription pilot; geometric exponent reconciliation lead and conditional current nonidentification; primary observation pages pending |
+| REC-012B | Cavendish's repeated 1781 tube readings | Conditional common-calibration incompatibility under direct and reciprocal conventions; second scan introduction checked; pause pending observation pages |
+
+See [REC-012B calibration compatibility](research/REC-012B-cavendish-calibration.md) and [executable audit](research/rec012b_calibration.js).
 
 See [REC-012 tube-ratio audit](research/REC-012-cavendish-tube-ratios.md) and [executable audit](research/rec012_cavendish.js).
 
