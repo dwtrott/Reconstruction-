@@ -39,6 +39,9 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-013B | Hubert's 1840 Paris exposure guide | Secondary-transcription pilot; sharp interval factor projections; exact central-entry minimax certificate; original image pending |
 | REC-013C | Goupil-Fesquet's 1839 field records and Hubert's manual | Partial manuscript facsimile verified; seven timed images, failed attempts, source-dependent contrast; separate Nov 22 series |
 | REC-013D | Joly de Lotbinière's lost photographic plates | Five print-design catalogue crosswalk; Parthenon role conflict and numbering lead; notebooks located but not inspected |
+| REC-014 | Isabel Eaton's 1899 domestic-service tenure records | 875 reported periods, proxy-channel sensitivity; conditional aggregation discrepancy; repeat-report footnote and comparator audit |
+
+See [REC-014 tenure audit](research/REC-014-eaton-tenure.md) and [executable audit](research/rec014_eaton.js).
 
 See [REC-013D attribution crosswalk](research/REC-013D-joly-attribution.md).
 
