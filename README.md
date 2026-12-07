@@ -32,6 +32,9 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-010D | Hamilton's 1799–1817 Atlantic observations | Counterevidence attributed; provisional wind aggregate check; 24 retained within-voyage transitions audited |
 | REC-011 | Smeaton's 1759 undershot waterwheel experiments | 27 sets cross-checked across printings; denominator sensitivity, arithmetic conflicts, exploratory group holdout |
 | REC-011B | Smeaton's 1759 overshot waterwheel experiments | 16 sets across two printings; full-boundary comparison with 27 undershot sets; printed-ratio and power discrepancies |
+| REC-011C | Smeaton's specimen load sweep | Eight running points and stall cross-checked; objective-dependent maximum and conditional friction threshold |
+
+See [REC-011C load sweep](research/REC-011C-smeaton-load-sweep.md) and [executable audit](research/rec011c_load_sweep.js).
 
 See [REC-011B overshot audit](research/REC-011B-smeaton-overshot.md) and [executable audit](research/rec011b_overshot.js).
 
