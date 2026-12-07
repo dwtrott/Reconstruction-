@@ -41,6 +41,9 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-013D | Joly de Lotbinière's lost photographic plates | Five print-design catalogue crosswalk; Parthenon role conflict and numbering lead; notebooks located but not inspected |
 | REC-014 | Isabel Eaton's 1899 domestic-service tenure records | 875 reported periods, proxy-channel sensitivity; conditional aggregation discrepancy; repeat-report footnote and comparator audit |
 | REC-014B | Watson's 1928 Philadelphia household-employment survey (published 1932) | 1,103 ongoing tenure reports; exact conditional incident-duration bounds and turnover countermodels |
+| REC-015 | Syme's 1821 colour nomenclature | 23 definitions and three reference plates visually checked; five-node recursive component; 17 dependent colours; conditional affine countermodel |
+
+See [REC-015 colour graph](research/REC-015-syme-colour-graph.md) and [executable audit](research/rec015_syme.js).
 
 See [REC-014B duration audit](research/REC-014B-watson-duration.md) and [exact Python audit](research/rec014b_watson.py).
 
