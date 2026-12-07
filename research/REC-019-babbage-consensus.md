@@ -29,7 +29,7 @@ All 22 x 6 suffixes are embedded as strings in the companion script. The first f
 | 63747 | .8044598 | 3 | 97 | -100 |
 | 67951 | .8321959 | 3 | 58 | -100 |
 
-Native-precision and normalized seven-place correct counts coincide. Equal row voting fails on all six selected locations (30/132 cells correct, 102 wrong). Only the two Vega rows and Babbage are correct at every location. These are not random locations; neither the 77.27% selected-cell error rate nor 6/6 voting failure estimates the general accuracy of any table or of majority voting.
+Native-precision and normalized seven-place correct counts coincide. Equal row voting fails on all six selected locations (28/132 cells correct, 104 wrong). Only the two Vega rows and Babbage are correct at every location. These are not random locations; neither the 78.79% selected-cell error rate nor 6/6 voting failure estimates the general accuracy of any table or of majority voting.
 
 Four normalized profiles explain all 22 rows:
 - 40 13 36 10 97 58: 14
