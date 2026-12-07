@@ -49,6 +49,9 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-016C | Turah wavy-handled ceramic luminescence | Four of seven measured; rank and interval sensitivity, 210 missing-rank completions; no historical W-ID crosswalk |
 | REC-017 | Blake's Songs of Innocence and of Experience | Two 54-plate catalogues and 1893 facsimile; order, adjacency, missing-plate insertion and section migration audit; image verification pending |
 | REC-017B | Blake's double-sided leaves (Innocence copy X) | Seven physical pairings; candidate catalogue correction; sharp permutation bounds and section-migration obstruction |
+| REC-018 | Leavitt's 1908 and 1912 Cepheid tables | 16 prior + 9 added; source prose count mismatch; chronological holdout and rounding robustness; no extrapolation |
+
+See [REC-018 Leavitt publication-cohort audit](research/REC-018-leavitt-publication-holdout.md) and [Python verification](research/rec018_leavitt.py).
 
 See [REC-017B intact leaf audit](research/REC-017B-blake-leaf-constraints.md) and [Python verification](research/rec017b_blake_leaves.py).
 
