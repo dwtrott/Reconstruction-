@@ -37,6 +37,9 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-012B | Cavendish's repeated 1781 tube readings | Conditional common-calibration incompatibility under direct and reciprocal conventions; second scan introduction checked; pause pending observation pages |
 | REC-013 | Seager's 1840 daguerreotype exposure guide | 35 cells visually verified; exact separable minimax factor; robust rounding bound; ranges retained |
 | REC-013B | Hubert's 1840 Paris exposure guide | Secondary-transcription pilot; sharp interval factor projections; exact central-entry minimax certificate; original image pending |
+| REC-013C | Goupil-Fesquet's 1839 field records and Hubert's manual | Partial manuscript facsimile verified; seven timed images, failed attempts, source-dependent contrast; separate Nov 22 series |
+
+See [REC-013C field record reconciliation](research/REC-013C-goupil-field-records.md) and [executable audit](research/rec013c_goupil.js).
 
 See [REC-013B Paris guide](research/REC-013B-hubert-exposure.md) and [exact Python audit](research/rec013b_hubert.py).
 
