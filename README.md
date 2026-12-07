@@ -35,6 +35,9 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-011C | Smeaton's specimen load sweep | Eight running points and stall cross-checked; objective-dependent maximum and conditional friction threshold |
 | REC-012 | Cavendish's 1773 and 1781 electrical tube comparisons | Secondary-transcription pilot; geometric exponent reconciliation lead and conditional current nonidentification; primary observation pages pending |
 | REC-012B | Cavendish's repeated 1781 tube readings | Conditional common-calibration incompatibility under direct and reciprocal conventions; second scan introduction checked; pause pending observation pages |
+| REC-013 | Seager's 1840 daguerreotype exposure guide | 35 cells visually verified; exact separable minimax factor; robust rounding bound; ranges retained |
+
+See [REC-013 exposure guide](research/REC-013-seager-exposure.md) and [exact Python audit](research/rec013_seager.py).
 
 See [REC-012B calibration compatibility](research/REC-012B-cavendish-calibration.md) and [executable audit](research/rec012b_calibration.js).
 
