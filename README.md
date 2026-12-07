@@ -37,6 +37,10 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-012B | Cavendish's repeated 1781 tube readings | Conditional common-calibration incompatibility under direct and reciprocal conventions; second scan introduction checked; pause pending observation pages |
 | REC-013 | Seager's 1840 daguerreotype exposure guide | 35 cells visually verified; exact separable minimax factor; robust rounding bound; ranges retained |
 
+| REC-013B | Hubert's 1840 Paris exposure guide | Secondary-transcription pilot; sharp interval factor projections; exact central-entry minimax certificate; original image pending |
+
+See [REC-013B Paris guide](research/REC-013B-hubert-exposure.md) and [exact Python audit](research/rec013b_hubert.py).
+
 See [REC-013 exposure guide](research/REC-013-seager-exposure.md) and [exact Python audit](research/rec013_seager.py).
 
 See [REC-012B calibration compatibility](research/REC-012B-cavendish-calibration.md) and [executable audit](research/rec012b_calibration.js).
