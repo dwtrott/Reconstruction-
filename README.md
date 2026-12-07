@@ -52,6 +52,9 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-018 | Leavitt's 1908 and 1912 Cepheid tables | 16 prior + 9 added; source prose count mismatch; chronological holdout and rounding robustness; no extrapolation |
 | REC-018B | Leavitt historical and modern measurement channels | 25 HV joins; 300 period orderings preserved; fixed publication-cohort channel substitutions; training scatter versus holdout sensitivity |
 | REC-019 | Babbage's inherited logarithm errors | 22 editions, 132 suffixes; majority fails all six selected sites; double-rounding control and candidate meeting-summary correction |
+| REC-019B | Glaisher's 1873 inherited-error comparisons | 31 editions and 11 site marginals; sharp relaxed majority-flag bounds; 52943 control and errata channels |
+
+See [REC-019B persistence audit](research/REC-019B-glaisher-error-persistence.md) and [Python verification](research/rec019b_glaisher.py).
 
 See [REC-019 consensus audit](research/REC-019-babbage-consensus.md) and [Python verification](research/rec019_babbage.py).
 
