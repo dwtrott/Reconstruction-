@@ -43,6 +43,9 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-014B | Watson's 1928 Philadelphia household-employment survey (published 1932) | 1,103 ongoing tenure reports; exact conditional incident-duration bounds and turnover countermodels |
 | REC-015 | Syme's 1821 colour nomenclature | 23 definitions and three reference plates visually checked; five-node recursive component; 17 dependent colours; conditional affine countermodel |
 | REC-015B | Darwin's 1834 Valparaiso market fish | Eleven field records; four catalogue/publication links; fresh versus preserved colour and ditto omission; five unresolved standard-colour leads |
+| REC-015C | Darwin's fish custody and object identity | Four historical field-number links; three 1939 checks, one 1999 non-location; two out-of-cohort accession controls; pause pending current records |
+
+See [REC-015C custody audit](research/REC-015C-fish-custody.md) and [Python verification](research/rec015c_custody.py).
 
 See [REC-015B field colour crosswalk](research/REC-015B-valparaiso-colour.md) and [executable audit](research/rec015b_valparaiso.js).
 
