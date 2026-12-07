@@ -48,6 +48,9 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-016B | Petrie's W-ware date notation | 31 types, 465 hypothetical pairs; hull encoding adds 51 grade cells and 17 pair overlaps; facsimile pending |
 | REC-016C | Turah wavy-handled ceramic luminescence | Four of seven measured; rank and interval sensitivity, 210 missing-rank completions; no historical W-ID crosswalk |
 | REC-017 | Blake's Songs of Innocence and of Experience | Two 54-plate catalogues and 1893 facsimile; order, adjacency, missing-plate insertion and section migration audit; image verification pending |
+| REC-017B | Blake's double-sided leaves (Innocence copy X) | Seven physical pairings; candidate catalogue correction; sharp permutation bounds and section-migration obstruction |
+
+See [REC-017B intact leaf audit](research/REC-017B-blake-leaf-constraints.md) and [Python verification](research/rec017b_blake_leaves.py).
 
 See [REC-017 plate order audit](research/REC-017-blake-plate-order.md) and [Python verification](research/rec017_blake.py).
 
