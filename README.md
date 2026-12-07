@@ -36,7 +36,6 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-012 | Cavendish's 1773 and 1781 electrical tube comparisons | Secondary-transcription pilot; geometric exponent reconciliation lead and conditional current nonidentification; primary observation pages pending |
 | REC-012B | Cavendish's repeated 1781 tube readings | Conditional common-calibration incompatibility under direct and reciprocal conventions; second scan introduction checked; pause pending observation pages |
 | REC-013 | Seager's 1840 daguerreotype exposure guide | 35 cells visually verified; exact separable minimax factor; robust rounding bound; ranges retained |
-
 | REC-013B | Hubert's 1840 Paris exposure guide | Secondary-transcription pilot; sharp interval factor projections; exact central-entry minimax certificate; original image pending |
 
 See [REC-013B Paris guide](research/REC-013B-hubert-exposure.md) and [exact Python audit](research/rec013b_hubert.py).
