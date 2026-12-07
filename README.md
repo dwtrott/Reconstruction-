@@ -47,6 +47,9 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-016 | Petrie's 1901 Abydos sequence-date examples | Eight grave groups, 41 type occurrences; asymmetric repair and deletion audit; page images pending |
 | REC-016B | Petrie's W-ware date notation | 31 types, 465 hypothetical pairs; hull encoding adds 51 grade cells and 17 pair overlaps; facsimile pending |
 | REC-016C | Turah wavy-handled ceramic luminescence | Four of seven measured; rank and interval sensitivity, 210 missing-rank completions; no historical W-ID crosswalk |
+| REC-017 | Blake's Songs of Innocence and of Experience | Two 54-plate catalogues and 1893 facsimile; order, adjacency, missing-plate insertion and section migration audit; image verification pending |
+
+See [REC-017 plate order audit](research/REC-017-blake-plate-order.md) and [Python verification](research/rec017_blake.py).
 
 See [REC-016C OSL audit](research/REC-016C-turah-osl.md) and [exact Python verification](research/rec016c_osl.py).
 
