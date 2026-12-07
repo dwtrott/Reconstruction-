@@ -44,6 +44,9 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-015 | Syme's 1821 colour nomenclature | 23 definitions and three reference plates visually checked; five-node recursive component; 17 dependent colours; conditional affine countermodel |
 | REC-015B | Darwin's 1834 Valparaiso market fish | Eleven field records; four catalogue/publication links; fresh versus preserved colour and ditto omission; five unresolved standard-colour leads |
 | REC-015C | Darwin's fish custody and object identity | Four historical field-number links; three 1939 checks, one 1999 non-location; two out-of-cohort accession controls; pause pending current records |
+| REC-016 | Petrie's 1901 Abydos sequence-date examples | Eight grave groups, 41 type occurrences; asymmetric repair and deletion audit; page images pending |
+
+See [REC-016 sequence-date audit](research/REC-016-petrie-sequence-dates.md) and [Python verification](research/rec016_petrie.py).
 
 See [REC-015C custody audit](research/REC-015C-fish-custody.md) and [Python verification](research/rec015c_custody.py).
 
