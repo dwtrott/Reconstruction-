@@ -51,6 +51,9 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-017B | Blake's double-sided leaves (Innocence copy X) | Seven physical pairings; candidate catalogue correction; sharp permutation bounds and section-migration obstruction |
 | REC-018 | Leavitt's 1908 and 1912 Cepheid tables | 16 prior + 9 added; source prose count mismatch; chronological holdout and rounding robustness; no extrapolation |
 | REC-018B | Leavitt historical and modern measurement channels | 25 HV joins; 300 period orderings preserved; fixed publication-cohort channel substitutions; training scatter versus holdout sensitivity |
+| REC-019 | Babbage's inherited logarithm errors | 22 editions, 132 suffixes; majority fails all six selected sites; double-rounding control and candidate meeting-summary correction |
+
+See [REC-019 consensus audit](research/REC-019-babbage-consensus.md) and [Python verification](research/rec019_babbage.py).
 
 See [REC-018B measurement-channel audit](research/REC-018B-leavitt-measurement-channels.md) and [JavaScript verification](research/rec018b_leavitt_channels.js).
 
