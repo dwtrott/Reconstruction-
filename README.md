@@ -46,6 +46,9 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-015C | Darwin's fish custody and object identity | Four historical field-number links; three 1939 checks, one 1999 non-location; two out-of-cohort accession controls; pause pending current records |
 | REC-016 | Petrie's 1901 Abydos sequence-date examples | Eight grave groups, 41 type occurrences; asymmetric repair and deletion audit; page images pending |
 | REC-016B | Petrie's W-ware date notation | 31 types, 465 hypothetical pairs; hull encoding adds 51 grade cells and 17 pair overlaps; facsimile pending |
+| REC-016C | Turah wavy-handled ceramic luminescence | Four of seven measured; rank and interval sensitivity, 210 missing-rank completions; no historical W-ID crosswalk |
+
+See [REC-016C OSL audit](research/REC-016C-turah-osl.md) and [exact Python verification](research/rec016c_osl.py).
 
 See [REC-016B notation audit](research/REC-016B-petrie-notation.md) and [executable audit](research/rec016b_w_notation.js).
 
