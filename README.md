@@ -54,6 +54,9 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-019 | Babbage's inherited logarithm errors | 22 editions, 132 suffixes; majority fails all six selected sites; double-rounding control and candidate meeting-summary correction |
 | REC-019B | Glaisher's 1873 inherited-error comparisons | 31 editions and 11 site marginals; sharp relaxed majority-flag bounds; 52943 control and errata channels |
 | REC-020 | Snow's 1856 water-supply mortality analysis | Six district contrasts and aggregate; sharp unknown-label bounds; aggregate relative decline survives all allocations; facsimile pending |
+| REC-020B | Simon's 1856 45-street comparison | Facsimile pilot; standardized reversal survives all unknown-source allocations and single-street deletions; printed total discrepancy |
+
+See [REC-020B street-standardization audit](research/REC-020B-simon-street-standardization.md) and [Python verification](research/rec020b_simon.py).
 
 See [REC-020 missing-supply audit](research/REC-020-snow-missing-supply.md) and [exact Python verification](research/rec020_snow.py).
 
