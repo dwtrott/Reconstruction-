@@ -67,6 +67,9 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-024 | Whewell's 1835 tidal survey | 28 complete rows across two digital scans; exact local phase reduction; conditional hour and ten-minute discrepancies; facsimile pending |
 | REC-024B | Whewell's 1834–35 tidal range extrema | 57 labels, 29 extraction discrepancies; 46 robust positive spread changes; sampling-window confounding and archive survival lead |
 | REC-024C | Denham's 1834 tide-gauge record and harmonic estimates | June tape-slip hazard; 15 secondary constituent rows; exact clock-invariant contrasts and scale-fit sensitivity |
+| REC-025 | Galton's 1880 mental imagery rankings | Facsimile audit; replicated coverage reversals; conditional 7–12 colour-absence count; original-return catalogues located |
+
+See [REC-025 ordinal reconstruction](research/REC-025-galton-imagery-ranks.md) and [JavaScript verification](research/rec025_galton.js).
 
 See [REC-024C harmonic audit](research/REC-024C-denham-harmonics.md) and [JavaScript verification](research/rec024c_denham_harmonics.js).
 
