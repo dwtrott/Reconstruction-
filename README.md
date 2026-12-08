@@ -78,6 +78,10 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-028C | Breslau annual death counts and age heaping | 500 counts checked; 42/45 positive round-age contrasts; 45/45 leave-out checks; sharp conditional repair and missing-count bounds |
 | REC-029 | Du Bois's Georgia population chart (1900) | Three source channels; three candidate label discrepancies; documented Walton County reallocation; 16 exact sensitivity vectors |
 
+| REC-029B | Du Bois's 1890 city/rural spiral | 22 census municipalities; 4,000-person threshold reconciled exactly; hybrid Black-population grouping matches within one person; 18,304 conditional relabeling bound |
+
+See [REC-029B urban threshold audit](research/REC-029B-dubois-urban-thresholds.md) and [JavaScript verification](research/rec029b_dubois_urban.js).
+
 See [REC-029 Georgia population audit](research/REC-029-dubois-georgia-population.md) and [Python verification](research/rec029_dubois.py).
 
 See [REC-028C age-heaping audit](research/REC-028C-breslau-age-heaping.md) and [JavaScript verification](research/rec028c_breslau.js).
