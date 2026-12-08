@@ -64,6 +64,9 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-023 | Braille's 1829 phonetic shorthand | 20 signs recovered from facsimile; two digital symbol corrections, candidate gn label omission, exact rectangular code and dash-loss audit |
 | REC-023B | Braille's 1829 plainsong glyphs | 84 note cells and 12 selected controls; three explicit exceptions eliminate four clef collisions; dash-loss and mode-marker audit |
 | REC-023C | Robyn's 1867 contextual music notation | Facsimile audit; 2,401 injective pitch transitions; 87,380 duration strings per meter; exact metric ambiguity counts |
+| REC-024 | Whewell's 1835 tidal survey | 28 complete rows across two digital scans; exact local phase reduction; conditional hour and ten-minute discrepancies; facsimile pending |
+
+See [REC-024 tidal reduction audit](research/REC-024-whewell-tidal-reduction.md) and [JavaScript verification](research/rec024_whewell.js).
 
 See [REC-023C contextual decoding](research/REC-023C-robyn-contextual-decoding.md) and [Python verification](research/rec023c_robyn.py).
 
