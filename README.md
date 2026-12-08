@@ -65,6 +65,9 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-023B | Braille's 1829 plainsong glyphs | 84 note cells and 12 selected controls; three explicit exceptions eliminate four clef collisions; dash-loss and mode-marker audit |
 | REC-023C | Robyn's 1867 contextual music notation | Facsimile audit; 2,401 injective pitch transitions; 87,380 duration strings per meter; exact metric ambiguity counts |
 | REC-024 | Whewell's 1835 tidal survey | 28 complete rows across two digital scans; exact local phase reduction; conditional hour and ten-minute discrepancies; facsimile pending |
+| REC-024B | Whewell's 1834–35 tidal range extrema | 57 labels, 29 extraction discrepancies; 46 robust positive spread changes; sampling-window confounding and archive survival lead |
+
+See [REC-024B tidal range audit](research/REC-024B-whewell-range-extremes.md) and [JavaScript verification](research/rec024b_whewell_ranges.js).
 
 See [REC-024 tidal reduction audit](research/REC-024-whewell-tidal-reduction.md) and [JavaScript verification](research/rec024_whewell.js).
 
