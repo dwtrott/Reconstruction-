@@ -81,6 +81,9 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-029B | Du Bois's 1890 city/rural spiral | 22 census municipalities; 4,000-person threshold reconciled exactly; hybrid Black-population grouping matches within one person; 18,304 conditional relabeling bound |
 
 | REC-030 | Nightingale's 1854–56 mortality table | 72 rate cells reconciled; 24 exact denominator intervals; sharp conditional pooled decline and nine rank reversals |
+| REC-031 | Hollerith's 1889 and 1890 age encodings | Proposed decimal versus deployed five-year fields; exact conditional fault and erasure comparison; exceptional codes excluded |
+
+See [REC-031 age-code reconstruction](research/REC-031-hollerith-age-code.md) and [JavaScript verification](research/rec031_hollerith.js).
 
 See [REC-030 denominator recovery](research/REC-030-nightingale-denominator-recovery.md) and [JavaScript verification](research/rec030_nightingale.js).
 
