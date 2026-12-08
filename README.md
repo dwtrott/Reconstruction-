@@ -70,6 +70,9 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-025 | Galton's 1880 mental imagery rankings | Facsimile audit; replicated coverage reversals; conditional 7–12 colour-absence count; original-return catalogues located |
 | REC-025B | Galton's changing imagery questionnaire | Early form facsimile and Darwin enclosure/copy; 20-to-14 topic crosswalk; conditional information-loss model; 1882 summary pending |
 | REC-026 | Babbage's English and French pin-making tables | 1832 facsimile audit; inherited 1761 heading-cost anomaly and contemporary correction lead; 31 staffing optima cross-checked |
+| REC-027 | Herschel's 1800 invisible-ray experiment | 111 readings visually transcribed; eight control-adjusted effects reproduced; sharp conditional peak-order sensitivity |
+
+See [REC-027 control reconstruction](research/REC-027-herschel-control-reconstruction.md) and [JavaScript verification](research/rec027_herschel.js).
 
 See [REC-026 pin-cost audit](research/REC-026-babbage-pin-costs.md) and [JavaScript verification](research/rec026_babbage.js).
 
