@@ -75,6 +75,10 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-028 | Graunt's 1662 mortality table and population age stock | Two terminal-age scenarios; sharp conditional 16–56 bounds, impossible 1% elder stock; two childhood-anchor channels reconcile at rounded precision | 
 | REC-028B | Halley's 1693 age stock and missing annuity tail | 84 counts, 12 subtotals; age-14 transcription discrepancy; sharp tail bounds and six-price relaxed consistency limit |
 
+| REC-028C | Breslau annual death counts and age heaping | 500 counts checked; 42/45 positive round-age contrasts; 45/45 leave-out checks; sharp conditional repair and missing-count bounds |
+
+See [REC-028C age-heaping audit](research/REC-028C-breslau-age-heaping.md) and [JavaScript verification](research/rec028c_breslau.js).
+
 See [REC-028B annuity-tail audit](research/REC-028B-halley-annuity-tail.md) and [exact JavaScript verification](research/rec028b_halley.js).
 
 See [REC-028 population-stock audit](research/REC-028-graunt-population-stock.md) and [JavaScript verification](research/rec028_graunt.js).
