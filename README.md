@@ -62,6 +62,10 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-022B | Rumford's 1804 paired cooling and warming | 12 paired readings; OCR alternatives retained; exact conditional rejection of constant-rate transfer for both vessels |
 | REC-022C | Rumford 1804 within-warming reachability | Exact bare-vessel obstruction; certified error brackets and covered-vessel feasible witnesses; manuscript located |
 
+| REC-023 | Braille's 1829 phonetic shorthand | 20 signs recovered from facsimile; two digital symbol corrections, candidate gn label omission, exact rectangular code and dash-loss audit |
+
+See [REC-023 shorthand audit](research/REC-023-braille-shorthand.md) and [executable JavaScript verification](research/rec023_braille.js).
+
 See [REC-022C reachability audit](research/REC-022C-rumford-reachability.md) and [exact JavaScript verification](research/rec022c_rumford_reachability.js).
 
 See [REC-022B transfer audit](research/REC-022B-rumford-warming-transfer.md) and [JavaScript verification](research/rec022b_rumford_transfer.js).
