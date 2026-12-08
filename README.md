@@ -63,6 +63,10 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-022C | Rumford 1804 within-warming reachability | Exact bare-vessel obstruction; certified error brackets and covered-vessel feasible witnesses; manuscript located |
 | REC-023 | Braille's 1829 phonetic shorthand | 20 signs recovered from facsimile; two digital symbol corrections, candidate gn label omission, exact rectangular code and dash-loss audit |
 
+| REC-023B | Braille's 1829 plainsong glyphs | 84 note cells and 12 selected controls; three explicit exceptions eliminate four clef collisions; dash-loss and mode-marker audit |
+
+See [REC-023B plainsong reconstruction](research/REC-023B-braille-plainsong.md) and [executable verification](research/rec023b_plainsong.js).
+
 See [REC-023 shorthand audit](research/REC-023-braille-shorthand.md) and [executable JavaScript verification](research/rec023_braille.js).
 
 See [REC-022C reachability audit](research/REC-022C-rumford-reachability.md) and [exact JavaScript verification](research/rec022c_rumford_reachability.js).
