@@ -57,6 +57,9 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-020B | Simon's 1856 45-street comparison | Facsimile pilot; standardized reversal survives all unknown-source allocations and single-street deletions; printed total discrepancy |
 | REC-020C | Snow and Simon's population-denominator reconciliation | Facsimiles and nine component rows reconcile 10,000-person subtotal difference; all 16 cross-period denominator scenarios preserve decline |
 | REC-021 | Chladni's vibration-number table in Wheatstone (1833) | 21 high-mode cells and eight axis cells; sharp relaxed quadratic fit bound; equal-index collision and progression discrepancy |
+| REC-021B | Chladni–Waller diagonal calibration | Six shared high modes; factor-six source concordance; 1.37% scaled minimax error and 1.96% leave-one-out maximum; OCR verification pending |
+
+See [REC-021B diagonal calibration](research/REC-021B-waller-diagonal-calibration.md) and [exact Python verification](research/rec021b_waller.py).
 
 See [REC-021 frequency-anchor audit](research/REC-021-chladni-frequency-anchors.md) and [JavaScript verification](research/rec021_chladni.js).
 
