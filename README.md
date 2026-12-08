@@ -82,6 +82,9 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 
 | REC-030 | Nightingale's 1854–56 mortality table | 72 rate cells reconciled; 24 exact denominator intervals; sharp conditional pooled decline and nine rank reversals |
 | REC-031 | Hollerith's 1889 and 1890 age encodings | Proposed decimal versus deployed five-year fields; exact conditional fault and erasure comparison; exceptional codes excluded |
+| REC-032 | Joule's mercury apparatus wetting calibration (1850) | 40 trials, 80 differences reconciled; exact deletion robustness; manuscript comparison pending |
+
+See [REC-032 wetting calibration](research/REC-032-joule-wetting-calibration.md) and [reproducible audit](research/rec032_joule.js).
 
 See [REC-031 age-code reconstruction](research/REC-031-hollerith-age-code.md) and [JavaScript verification](research/rec031_hollerith.js).
 
