@@ -59,6 +59,9 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-021 | Chladni's vibration-number table in Wheatstone (1833) | 21 high-mode cells and eight axis cells; sharp relaxed quadratic fit bound; equal-index collision and progression discrepancy |
 | REC-021B | Chladni–Waller diagonal calibration | Six shared high modes; factor-six source concordance; 1.37% scaled minimax error and 1.96% leave-one-out maximum; OCR verification pending |
 | REC-022 | Rumford's 1798 cooling curve | 14 facsimile-verified readings; exact single-rate obstruction and certified minimax error bracket 1.7066–1.7067 F at fixed 60 F ambient |
+| REC-022B | Rumford's 1804 paired cooling and warming | 12 paired readings; OCR alternatives retained; exact conditional rejection of constant-rate transfer for both vessels |
+
+See [REC-022B transfer audit](research/REC-022B-rumford-warming-transfer.md) and [JavaScript verification](research/rec022b_rumford_transfer.js).
 
 See [REC-022 cooling-curve audit](research/REC-022-rumford-cooling.md) and [exact JavaScript verification](research/rec022_rumford.js).
 
