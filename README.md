@@ -80,6 +80,10 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 
 | REC-029B | Du Bois's 1890 city/rural spiral | 22 census municipalities; 4,000-person threshold reconciled exactly; hybrid Black-population grouping matches within one person; 18,304 conditional relabeling bound |
 
+| REC-030 | Nightingale's 1854–56 mortality table | 72 rate cells reconciled; 24 exact denominator intervals; sharp conditional pooled decline and nine rank reversals |
+
+See [REC-030 denominator recovery](research/REC-030-nightingale-denominator-recovery.md) and [JavaScript verification](research/rec030_nightingale.js).
+
 See [REC-029B urban threshold audit](research/REC-029B-dubois-urban-thresholds.md) and [JavaScript verification](research/rec029b_dubois_urban.js).
 
 See [REC-029 Georgia population audit](research/REC-029-dubois-georgia-population.md) and [Python verification](research/rec029_dubois.py).
