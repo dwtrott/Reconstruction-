@@ -56,6 +56,9 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-020 | Snow's 1856 water-supply mortality analysis | Six district contrasts and aggregate; sharp unknown-label bounds; aggregate relative decline survives all allocations; facsimile pending |
 | REC-020B | Simon's 1856 45-street comparison | Facsimile pilot; standardized reversal survives all unknown-source allocations and single-street deletions; printed total discrepancy |
 | REC-020C | Snow and Simon's population-denominator reconciliation | Facsimiles and nine component rows reconcile 10,000-person subtotal difference; all 16 cross-period denominator scenarios preserve decline |
+| REC-021 | Chladni's vibration-number table in Wheatstone (1833) | 21 high-mode cells and eight axis cells; sharp relaxed quadratic fit bound; equal-index collision and progression discrepancy |
+
+See [REC-021 frequency-anchor audit](research/REC-021-chladni-frequency-anchors.md) and [JavaScript verification](research/rec021_chladni.js).
 
 See [REC-020C denominator reconciliation](research/REC-020C-snow-denominator-reconciliation.md) and [JavaScript verification](research/rec020c_snow_denominators.js).
 
