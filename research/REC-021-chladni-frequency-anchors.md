@@ -1,0 +1,31 @@
+# REC-021 — Chladni's square-plate spectrum in Wheatstone's 1833 account
+
+Date: 2026-12-07. Status: facsimile-based bounded pilot; established plate-vibration theory, not a new physical law.
+
+## Question and provenance
+
+Can the historical nodal labels predict the relative vibration numbers with one quadratic scale, and how much precision is actually supported by the printed table? This is a new subject within Reconstruction, not an extension of the Ellis pitch-standard studies. The main README, research directory and open PR/issue searches were checked before selection.
+
+Primary witness: Charles Wheatstone, "On the Figures obtained by strewing Sand on Vibrating Surfaces, commonly called Acoustic Figures," Philosophical Transactions of the Royal Society of London 123 (1833), pp. 593–626, read 14 March 1833. [Facsimile](https://upload.wikimedia.org/wikipedia/commons/5/5b/On_the_Figures_Obtained_by_Strewing_Sand_on_Vibrating_Surfaces,_Commonly_Called_Acoustic_Figures_(IA_jstor-108009).pdf). Visually inspected PDF pages 3–5 (zero-based 2–4), printed pp. 595–597. The paper attributes the table to Chladni's experiments and explains the two-direction nodal notation and superposition. This is a contemporary published secondary witness to Chladni's observations, not a transcription of his laboratory records. Chladni's 1817 book is identified at ETH-Bibliothek Zürich, Rar 5287, [DOI](https://doi.org/10.3931/e-rara-3811); direct PDF retrieval failed, so no claim of independent edition confirmation is made.
+
+## Data and model
+
+The companion script records the complete triangular block 4 <= n <= m <= 9 (21 cells, 47 printed numerical anchors), all eight populated axis cells (m,0), m=2,...,9, and comparison cell (9,2). The relative vibration-number column is not interpreted as absolute hertz. Numeric +/- and question marks are retained where attached to the numerical anchors; musical note names, octave superscripts, dividers between variants and graphical marks are not encoded. Repeated numbers retained. The interval [L,U] is the hull of printed integer anchors, NOT a measured uncertainty interval; variants may actually represent different modes. This pilot allows arbitrary selection inside the hull as a deliberately permissive relaxation. The added one-unit expansion is a sensitivity scenario, not a physically calibrated interpretation of the signs. The complete lower-order triangular block was not transcribed.
+
+Fit f = k S with S=m^2+n^2, k>0. For each cell choose any y in [L,U] and seek min over k and y of max |k S-y|/y. For 0<=e<1 feasibility is exactly (1-e)L <= kS <= (1+e)U in each cell, since these inequalities are equivalent to overlap of [L,U] with [kS/(1+e), kS/(1-e)]. Let A=max L/S, B=min U/S. The least e is max(0,(A-B)/(A+B)). When A>B the unique minimizing k is 2AB/(A+B); proof follows by intersecting the scalar intervals. If A<=B any k in [A,B] fits exactly. The script verifies all feasibility inequalities at the rational optimum using exact safe-range integer products.
+
+## Results
+
+* A=561/145 (9,8); B=112/32=7/2 (4,4).
+* Exact e=107/2137=0.0500701918577445; k=7854/2137=3.675245671502106. Even granting any value within every printed hull, no scale predicts all 21 cells to better than 5.007% relative accuracy. Expanding every hull by one vibration-number unit still requires 4.475% error.
+* A separate index collision: (9,2) and (7,6) have equal S=85, but anchors 315 versus 320,324,325. A function of S alone cannot exactly represent both, even if an arbitrary nonlinear function of S is permitted. The minimum anchor-hull gap is five units, or three after each hull is expanded by one unit. This is a numerical counterexample under the declared encoding, not a claim about uncertainty or identical physical conditions.
+* Axis control: every numeric hull for (m,0), m=2,...,9 contains (2m-1)^2, including 49 for (4,0) and 121 for (6,0). Some are flagged/boundary values. Wheatstone p.596 prints a supposed arithmetic progression 3,5,9,11,... in a sentence about consecutive modes; the table supports the hypothesis of an omitted 7. This is a verified internal textual/numeric mismatch, not proof of authorial intent or an original typesetting error.
+* The gravest (1,1) anchor is 6 on p.595. The fitted scale normalized by 6 is 0.61254. Waller's 1939 paper gives a rough normalized higher-mode coefficient 3/4 for m,n>3; its direct application to these anchors (scale 4.5) intersects none of the 21 hulls. This is a descriptive comparison of two historical sources, not a refutation of Waller: mode notation, plate parameters and calibration must be harmonized before drawing physical conclusions.
+
+## Existing scholarship and limitations
+
+Mary D. Waller, "Vibrations of free square plates: part I. Normal vibrating modes," Proc. Phys. Soc. 51 (1939), 831, [DOI](https://doi.org/10.1088/0959-5309/51/5/312), explicitly credits the approximate quadratic relationship to Chladni. A. W. Leissa, *Vibration of Plates*, NASA SP-160 (1969), [report](https://ntrs.nasa.gov/citations/19700009156), documents free-plate boundary conditions, Wheatstone, Rayleigh and Ritz's later work. Y. F. Chen et al., "Exploring the resonant vibration of thin plates: Reconstruction of Chladni patterns and determination of resonant wave numbers" (2015), [DOI](https://doi.org/10.1121/1.4916704), provides modern experimental/theoretical reconstruction. The quadratic relationship, physical mode coupling and shortcomings of simple models are established; novelty of this specific anchor-hull calculation is unestablished. No experimental replication, calibrated plate parameters or statistical confidence interval is claimed. Transcription checked visually by one reader only. The original Chladni edition and Waller's full text remain unexamined.
+
+## Reproduction and next steps
+
+Run `node research/rec021_chladni.js`. Local standalone invocation passed; Git blob hash b116e4cfadf3eee0fac8a31e86ed714b75e19cd5 matched the committed file. The exact minimax witness and collision check are executable. Next: locate the 1817 table and compare numeric signs, variant separators, and normalization; read Waller's mode definitions and investigate the two historical scale conventions before fitting any physical model. Avoid duplicate calculations until that source check is possible.
