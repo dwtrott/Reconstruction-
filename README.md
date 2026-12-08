@@ -73,6 +73,10 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-027 | Herschel's 1800 invisible-ray experiment | 111 readings visually transcribed; eight control-adjusted effects reproduced; sharp conditional peak-order sensitivity |
 | REC-027B | Herschel's thermal carryover | 33 primary readings rechecked; exact conditional peak-order theorem and three endpoint witnesses; calibration inaccessible |
 
+| REC-028 | Graunt's 1662 mortality table and population age stock | Two terminal-age scenarios; sharp conditional 16–56 bounds, impossible 1% elder stock; two childhood-anchor channels reconcile at rounded precision |
+
+See [REC-028 population-stock audit](research/REC-028-graunt-population-stock.md) and [JavaScript verification](research/rec028_graunt.js).
+
 See [REC-027B thermal carryover](research/REC-027B-herschel-thermal-carryover.md) and [exact Python verification](research/rec027b_herschel_thermal.py).
 
 See [REC-027 control reconstruction](research/REC-027-herschel-control-reconstruction.md) and [JavaScript verification](research/rec027_herschel.js).
