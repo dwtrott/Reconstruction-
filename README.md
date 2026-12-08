@@ -66,6 +66,9 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-023C | Robyn's 1867 contextual music notation | Facsimile audit; 2,401 injective pitch transitions; 87,380 duration strings per meter; exact metric ambiguity counts |
 | REC-024 | Whewell's 1835 tidal survey | 28 complete rows across two digital scans; exact local phase reduction; conditional hour and ten-minute discrepancies; facsimile pending |
 | REC-024B | Whewell's 1834–35 tidal range extrema | 57 labels, 29 extraction discrepancies; 46 robust positive spread changes; sampling-window confounding and archive survival lead |
+| REC-024C | Denham's 1834 tide-gauge record and harmonic estimates | June tape-slip hazard; 15 secondary constituent rows; exact clock-invariant contrasts and scale-fit sensitivity |
+
+See [REC-024C harmonic audit](research/REC-024C-denham-harmonics.md) and [JavaScript verification](research/rec024c_denham_harmonics.js).
 
 See [REC-024B tidal range audit](research/REC-024B-whewell-range-extremes.md) and [JavaScript verification](research/rec024b_whewell_ranges.js).
 
