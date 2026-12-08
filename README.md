@@ -72,7 +72,10 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-026 | Babbage's English and French pin-making tables | 1832 facsimile audit; inherited 1761 heading-cost anomaly and contemporary correction lead; 31 staffing optima cross-checked |
 | REC-027 | Herschel's 1800 invisible-ray experiment | 111 readings visually transcribed; eight control-adjusted effects reproduced; sharp conditional peak-order sensitivity |
 | REC-027B | Herschel's thermal carryover | 33 primary readings rechecked; exact conditional peak-order theorem and three endpoint witnesses; calibration inaccessible |
-| REC-028 | Graunt's 1662 mortality table and population age stock | Two terminal-age scenarios; sharp conditional 16–56 bounds, impossible 1% elder stock; two childhood-anchor channels reconcile at rounded precision |
+| REC-028 | Graunt's 1662 mortality table and population age stock | Two terminal-age scenarios; sharp conditional 16–56 bounds, impossible 1% elder stock; two childhood-anchor channels reconcile at rounded precision | 
+| REC-028B | Halley's 1693 age stock and missing annuity tail | 84 counts, 12 subtotals; age-14 transcription discrepancy; sharp tail bounds and six-price relaxed consistency limit |
+
+See [REC-028B annuity-tail audit](research/REC-028B-halley-annuity-tail.md) and [exact JavaScript verification](research/rec028b_halley.js).
 
 See [REC-028 population-stock audit](research/REC-028-graunt-population-stock.md) and [JavaScript verification](research/rec028_graunt.js).
 
