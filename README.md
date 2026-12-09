@@ -123,6 +123,9 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 
 | REC-046 | Wright–Chanute 1901 aerodynamic calibration | Candidate letter arithmetic conflict; two report pages visually checked; three kite tests and conditional force sign; coefficient sensitivity and power control |
 | REC-046B | Wright's 1902 glide count and reference frames | Printed count verified; conditional concentration bound and glide-efficiency countermodels |
+| REC-047 | Mendel's 1866 dihybrid missing genotypes | 2016 PDF genotype-label conflict verified; 28,560 phenotype-constrained completions; both association signs unidentified |
+
+See [REC-047 missing genotype audit](research/REC-047-mendel-missing-genotypes.md) and [exact JavaScript verification](research/rec047_mendel.js).
 
 See [REC-046B glide-frame audit](research/REC-046B-wright-glide-frames.md) and [JavaScript verification](research/rec046b_glide_audit.js).
 
