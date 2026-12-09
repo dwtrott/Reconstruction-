@@ -121,6 +121,10 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-045 | Maria Mitchell's 1847 comet coordinate provenance | Ten cross-source pairs; eight rounding-compatible, two provisional discrepancies; early spherical motion reconstructed |
 | REC-045B | Mitchell, Rümker and Palmer orbit classification | March issue-date correction lead; attribution and orbit-class conflicts; conditional reciprocal-semimajor-axis rounding and sensitivity |
 
+| REC-046 | Wright–Chanute 1901 aerodynamic calibration | Candidate letter arithmetic conflict; two report pages visually checked; three kite tests and conditional force sign; coefficient sensitivity and power control |
+
+See [REC-046 calibration audit](research/REC-046-wright-chanute-calibration.md) and [JavaScript verification](research/rec046_wright.js).
+
 See [REC-045B orbit sign audit](research/REC-045B-mitchell-palmer-orbit-sign.md) and [Python sensitivity audit](research/rec045b_orbit_sign.py).
 
 See [REC-045 comet crosswalk](research/REC-045-mitchell-coordinate-crosswalk.md) and [Python audit](research/rec045_mitchell.py).
