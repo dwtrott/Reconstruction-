@@ -104,6 +104,10 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 
 | REC-038 | Michelson–Morley 1887 quarter-turn contrasts | 102 facsimile entries, 34 means reproduced; exact conditional affine-invariant harmonic bounds; no new physical claim |
 
+| REC-039 | Chadwick's 1839 London/Hereford mortality summaries (1843 supplement) | Ten class rows; two candidate transcription discrepancies; conditional age-band and common-decedent-composition bounds, not life expectancy |
+
+See [REC-039 age-band audit](research/REC-039-chadwick-age-bands.md) and [exact Python verification](research/rec039_chadwick.py).
+
 See [REC-038 quarter-turn contrasts](research/REC-038-michelson-morley-quarter-contrasts.md) and [JavaScript audit](research/rec038_michelson_morley.js).
 
 See [REC-037B palette survey](research/REC-037B-palette-survey.md) and [exact JavaScript enumeration](research/rec037b_palette.js).
