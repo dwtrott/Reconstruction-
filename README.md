@@ -108,6 +108,10 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 
 | REC-040 | Darwin's earthworm casting rates (1881–82) | Known erratum traced into 1882 review facsimile; later duration-summary mismatch, conditional rank reversals, exact depth consistency audit |
 
+| REC-041 | Jevons's 1871 numerical discrimination | 1,027 trials; three provisional rounding discrepancies; exact fixed-channel prior-shift decoder incompatibility |
+
+See [REC-041 prior-shift audit](research/REC-041-jevons-prior-shift.md) and [exact Python verification](research/rec041_jevons.py).
+
 See [REC-040 casting-rate audit](research/REC-040-darwin-worm-casting.md) and [JavaScript verification](research/rec040_worms.js).
 
 See [REC-039 age-band audit](research/REC-039-chadwick-age-bands.md) and [exact Python verification](research/rec039_chadwick.py).
