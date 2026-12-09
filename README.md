@@ -122,6 +122,7 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-045B | Mitchell, Rümker and Palmer orbit classification | March issue-date correction lead; attribution and orbit-class conflicts; conditional reciprocal-semimajor-axis rounding and sensitivity |
 
 | REC-046 | Wright–Chanute 1901 aerodynamic calibration | Candidate letter arithmetic conflict; two report pages visually checked; three kite tests and conditional force sign; coefficient sensitivity and power control |
+| REC-046B | Wright's 1902 glide count and reference frames | Printed count verified; conditional concentration bound and glide-efficiency countermodels |
 
 See [REC-046B glide-frame audit](research/REC-046B-wright-glide-frames.md) and [JavaScript verification](research/rec046b_glide_audit.js).
 
