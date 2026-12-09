@@ -98,6 +98,10 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 
 | REC-036 | Rayleigh–Ramsay argon density and Cavendish residual | Eight method summaries reconciled; sharp rounding-only density/volume incompatibility; conditional 1785 observation bound |
 
+| REC-037 | Burlington Fine Arts Club watercolour exposures (1894–98) | 13 coded rows, candidate decimal recovery; exact conditional transfer obstruction and eight dry/moist rank reversals; facsimile pending |
+
+See [REC-037 exposure transfer](research/REC-037-watercolour-exposure-transfer.md) and [Python exact audit](research/rec037_pigments.py).
+
 See [REC-036 density closure](research/REC-036-argon-density-closure.md) and [exact JavaScript audit](research/rec036_argon.js).
 
 See [REC-035C joint witnesses](research/REC-035C-lubbock-joint-witnesses.md) and [integer certificate verifier](research/rec035c_lubbock_witnesses.py).
