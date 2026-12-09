@@ -88,6 +88,10 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 
 | REC-034 | Rutherford–Geiger's 1910 interval histograms | 236 observed cells; one interval-count contradiction, 98 minimal conditional repairs; staggered dispersion and overlap audit |
 
+| REC-034B | Snow's 1911 staggered-histogram goodness of fit | Conditional overlap covariance; 20,000 seeded trials; nominal 5% rejection rises to 7.53%; historical boundaries unresolved |
+
+See [REC-034B overlap calibration](research/REC-034B-rutherford-geiger-overlap-calibration.md) and [Python verification](research/rec034b_overlap.py).
+
 See [REC-034 interval reconstruction](research/REC-034-rutherford-geiger-intervals.md) and [exact JavaScript audit](research/rec034_rutherford_geiger.js).
 
 See [REC-033 density reconstruction](research/REC-033-cavendish-density-rounding.md) and [exact JavaScript audit](research/rec033_cavendish_density.js).
