@@ -110,6 +110,10 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 
 | REC-041 | Jevons's 1871 numerical discrimination | 1,027 trials; three provisional rounding discrepancies; exact fixed-channel prior-shift decoder incompatibility |
 
+| REC-042 | Cattell's 1886 colour naming times | 80 timing cells checked against table image; five candidate OCR repairs; recovered familiarity contrasts and exact additive transfer limits |
+
+See [REC-042 colour timing audit](research/REC-042-cattell-colour-timing.md) and [JavaScript verification](research/rec042_cattell.js).
+
 See [REC-041 prior-shift audit](research/REC-041-jevons-prior-shift.md) and [exact Python verification](research/rec041_jevons.py).
 
 See [REC-040 casting-rate audit](research/REC-040-darwin-worm-casting.md) and [JavaScript verification](research/rec040_worms.js).
