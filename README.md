@@ -123,6 +123,8 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 
 | REC-046 | Wright–Chanute 1901 aerodynamic calibration | Candidate letter arithmetic conflict; two report pages visually checked; three kite tests and conditional force sign; coefficient sensitivity and power control |
 
+See [REC-046B glide-frame audit](research/REC-046B-wright-glide-frames.md) and [JavaScript verification](research/rec046b_glide_audit.js).
+
 See [REC-046 calibration audit](research/REC-046-wright-chanute-calibration.md) and [JavaScript verification](research/rec046_wright.js).
 
 See [REC-045B orbit sign audit](research/REC-045B-mitchell-palmer-orbit-sign.md) and [Python sensitivity audit](research/rec045b_orbit_sign.py).
