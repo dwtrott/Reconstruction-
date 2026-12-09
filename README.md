@@ -100,6 +100,10 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 
 | REC-037 | Burlington Fine Arts Club watercolour exposures (1894–98) | 13 coded rows, candidate decimal recovery; exact conditional transfer obstruction and eight dry/moist rank reversals; facsimile pending |
 
+| REC-037B | 1888 Victorian painters' palette survey | Ten rounded counts recoverable; carmine inconsistency; 278 conditional overlap tables; sharp 37–46 union and 27–36 multiple-use bounds |
+
+See [REC-037B palette survey](research/REC-037B-palette-survey.md) and [exact JavaScript enumeration](research/rec037b_palette.js).
+
 See [REC-037 exposure transfer](research/REC-037-watercolour-exposure-transfer.md) and [Python exact audit](research/rec037_pigments.py).
 
 See [REC-036 density closure](research/REC-036-argon-density-closure.md) and [exact JavaScript audit](research/rec036_argon.js).
