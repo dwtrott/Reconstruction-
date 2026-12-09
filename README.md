@@ -92,6 +92,10 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 
 | REC-035 | Lubbock's 1882 bee colour rankings | 100 journeys, 9 series; conditional OCR repair and pairwise rank bounds; full histogram countermodels excluding block sums |
 
+| REC-035B | Lubbock's series-specific rank sums | All 12 pairwise endpoints attained under block constraints; exactly three local two-journey logs; full seven-colour block feasibility unresolved |
+
+See [REC-035B block reconstruction](research/REC-035B-lubbock-block-reconstruction.md) and [Python verification](research/rec035b_lubbock_blocks.py).
+
 See [REC-035 rank reconstruction](research/REC-035-lubbock-rank-reconstruction.md) and [Python audit](research/rec035_lubbock.py).
 
 See [REC-034B overlap calibration](research/REC-034B-rutherford-geiger-overlap-calibration.md) and [Python verification](research/rec034b_overlap.py).
