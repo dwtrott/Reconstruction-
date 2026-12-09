@@ -1,0 +1,41 @@
+# REC-046 — Wright and Chanute: measurement transfer before powered flight
+
+Date: 2026-12-09. Status: bounded historical pilot, not a new aerodynamic theory.
+
+## Selection and provenance
+The main README through REC-045B and open issues/PRs were inspected; no Wright investigation or open overlap was found. This pilot changes domain to early aeronautical engineering. Palmer's original numerical dissertation still did not surface in targeted searches; no new result is claimed there.
+
+Primary channels:
+- Octave Chanute to Wilbur Wright, 25 Sep 1901, digital transcription: https://invention.psychology.msstate.edu/i/Wrights/library/Chanute_Wright_correspond/Sep25-1901.html (two displayed lift formulae).
+- Wilbur to Chanute, 26 Sep 1901: https://invention.psychology.msstate.edu/i/Wrights/library/Chanute_Wright_correspond/Sep26-1901.html (July 30 and Aug 9 kite tests; preliminary pressure coefficient).
+- Wilbur to Chanute, 6 Oct 1901: https://invention.psychology.msstate.edu/i/Wrights/library/Chanute_Wright_correspond/Oct6-1901.html (bicycle test, .0033 coefficient, postscript correcting stork-speed misunderstanding).
+- Wilbur Wright, Some Aeronautical Experiments, Smithsonian Report for 1902, revised from December 1901 paper, 1903 offprint, pp. 144–146; LOC Wright papers mss46706-05001168: https://tile.loc.gov/storage-services/service/mss/mss46706/mss46706-05001168/mss46706-05001168.pdf . Page images at zero-based PDF indices 9 and 10 inspected; all values below attributed to the printed report were verified there.
+- Wilbur diary 1900–1901, LOC item wright002232, https://www.loc.gov/item/wright002232/ : catalogue accessible but page retrieval failed. Letters above are transcriptions, not independently facsimile-verified.
+- Edward Huffaker diary, ECU transcription, August 11 entry https://digital.lib.ecu.edu/exhibits/wright/diaries/h1h1/ : indexed text identifies Chanute's detailed notes for Aug 9–10; direct page opening failed. No numeric values used from that channel.
+
+Context/counterevidence: NASA https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/drag-equation-of-the-1900s/ explains that Lilienthal's coefficients were geometry-specific rather than generally erroneous; https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/1901-wind-tunnel-tests/ describes the established pressure-coefficient correction and shape tests. Smithsonian https://airandspace.si.edu/explore/stories/researching-wright-way describes the misunderstanding and bicycle test. No novelty claimed for established history.
+
+## 1. Candidate arithmetic discrepancy (transcription only)
+Chanute's Sep 25 letter lists area 151 ft², speed 20.13 mph, coefficient .005, shape factors .79 and .30, reported lifts 241 and 101 lb respectively. Direct multiplication gives 241.691620005 and 91.78162785 lb. With .005 fixed by the historical formula, allow independent half-last-place rounding for the other three inputs: area [150.5,151.5], factor [.295,.305], speed [20.125,20.135]. Positive monotonicity gives the sharp relaxed Duchemin interval [89.90840605,93.66681316] lb, disjoint from [100.5,101.5]. A factor .3301314 would reproduce 101 with other central values; .33 is a candidate repair, not a recovered original reading. The first row is near the reported integer and ordinary input rounding can explain it. This is a verified incompatibility of the digital transcription, not yet a verified error by Chanute.
+
+The October 6 letter explicitly corrects a speed-unit misunderstanding in the September 26 discussion of a stork. Do not merge the stork wing-loading figures from different cited observers. It also reports a bicycle balance angle of 18° rather than the predicted 5°, with a same-size flat comparison requiring 24°; the reported reversal difference was 2°. The experiment compares a specified geometry and is not a universal refutation of Lilienthal.
+
+## 2. What the full-scale kite tests can identify
+Data: report p.145 gives (weight lb, incidence deg, horizontal pull lb) = (108,13,23) and (98,10,18). The latter matches the July 30 test in the Sep 26 letter, which also supplies wind 7.5 m/s (unit inferred from context). The same letter gives Aug 9 (108,10.5,18–20), wind 10 m/s, explicitly from Chanute's memorandum rather than Wilbur's notebook. Different sites (plain vs hilltop); not replicated controlled conditions.
+
+Assume steady equilibrium, horizontal tether, lift W equal to weight, nonnegative framing drag F, and no other unmodeled forces. Wing horizontal drag = D-F. For forward chord-parallel component T, projection yields T=W sin(theta)-(D-F)cos(theta). Thus T/cos(theta)=W tan(theta)-D+F. Define M=W tan(theta)-D. For angles below 90°, M>0 forces a positive chordwise component under these assumptions, regardless of unknown F. If M<0, F=0 and F>-M yield opposite signs, so the data alone do not identify the sign (these are algebraic countermodels, not physical estimates).
+
+Central M values: 13° +1.933765 lb; 10° -0.719956 lb; 10.5° +0.016617 to +2.016617 lb over the reported pull interval. At 13° the lower bound for T is 1.884202 lb at central values. An illustrative independent ±0.5 lb and ±0.5° box for the 13° record yields minimum M=107.5 tan(12.5°)-23.5=0.332176 lb, so sign survives that box. At 10.5° the smallest margin is fragile to tiny perturbations; no actual uncertainty bounds survive in these sources. This re-expresses Wright's original qualitative argument with explicit identification conditions; not a new observation of tangential force.
+
+## 3. Separating the causes of the lift shortfall
+Report p.144: predicted 240 lb at indicated 17 mph and 3°; could not sustain 100 lb; estimated lift near one-third. The revised report names anemometer overread near 15%, Smeaton pressure coefficient too high by at least 20%, Lilienthal factor .545 nearly 50% higher than new experiment, and biplane interference. These are approximate historical statements, not independent calibrated random variables.
+
+Conditional multiplicative model L=240*(1/1.15²)*k*(1/1.5)*b, where k is corrected/old pressure coefficient, b is remaining factor. For a 20% downward correction k=.8, L before b is 96.7864 lb; b=.8265625 would match the nominal 80 lb target. If 'too great by 20%' is read relative to the corrected quantity, k=1/1.2 gives 100.8192 lb and b=.7935. The September letter's .0032/.005 gives 77.4291; October letter's .0033/.005 gives 79.8488. Thus the later coefficient nearly closes the nominal shortfall without a further reduction, but does not estimate interference: measurement corrections may overlap, all quantities approximate, and one product cannot identify its individual factors. Do not infer b>1 as an aerodynamic finding. Modern NASA describes geometry mismatch and the corrected coefficient; this pilot adds explicit source-conditioned arithmetic only.
+
+## 4. Independent consistency control
+Report p.146 gives estimated horizontal resistance 40 lb at 24 mph and 35 lb at 33 mph (inferred from gliding geometry, not direct measurements with pilot). Using mechanical hp=D*v/375 gives 2.56 and 3.08 hp, +20.3125%. Under fixed supported weight, horizontal range per drop is proportional to 1/D; improvement 40/35-1=14.2857%, compatible with the reported about 15%. This checks the tradeoff between range and power; it is not shaft power or a fitted drag polar.
+
+## Reproducibility and limits
+Run node research/rec046_wright.js. The identical audit function was executed in a JS isolate and its numeric assertions passed; independent Python calculations corroborated the principal margins and calibration/power values. Standalone Node execution not performed. The formula interval is an analytic bound with ordinary floating-point endpoint evaluation; the wide gap makes floating-point error immaterial. No original manuscript transcription is silently repaired. No aerodynamic design recommendation, statistical confidence interval, or scholarly priority claim.
+
+Next: inspect Chanute letter manuscript and July 30 notebook, retrieve Chanute's Aug 9 memorandum, and compare Jan 5 1902 wind-tunnel sheets (LOC exhibition object 69, https://www.loc.gov/exhibits/dreamofflight/dream-achieve.html) before attempting a calibrated transfer analysis. Pause if those sources remain inaccessible.
