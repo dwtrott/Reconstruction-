@@ -84,6 +84,10 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-031 | Hollerith's 1889 and 1890 age encodings | Proposed decimal versus deployed five-year fields; exact conditional fault and erasure comparison; exceptional codes excluded |
 | REC-032 | Joule's mercury apparatus wetting calibration (1850) | 40 trials, 80 differences reconciled; exact deletion robustness; manuscript comparison pending |
 
+| REC-033 | Cavendish's 1798 earth-density table | 29 row rounding checks, shared-time feasibility, 42 density-only repairs excluded; known averaging discrepancy |
+
+See [REC-033 density reconstruction](research/REC-033-cavendish-density-rounding.md) and [exact JavaScript audit](research/rec033_cavendish_density.js).
+
 See [REC-032 wetting calibration](research/REC-032-joule-wetting-calibration.md) and [reproducible audit](research/rec032_joule.js).
 
 See [REC-031 age-code reconstruction](research/REC-031-hollerith-age-code.md) and [JavaScript verification](research/rec031_hollerith.js).
