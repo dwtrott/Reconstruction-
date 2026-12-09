@@ -125,6 +125,10 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-046B | Wright's 1902 glide count and reference frames | Printed count verified; conditional concentration bound and glide-efficiency countermodels |
 | REC-047 | Mendel's 1866 dihybrid missing genotypes | 2016 PDF genotype-label conflict verified; 28,560 phenotype-constrained completions; both association signs unidentified |
 
+| REC-047B | Mendel's three-factor experiment | 27 cells cross-checked; candidate digital label conflicts; sharp relaxed 27-cell and grouped discrepancy bounds; identical near-perfect aggregates hide divergent fine structure |
+
+See [REC-047B trihybrid aggregation audit](research/REC-047B-mendel-trihybrid-aggregation.md) and [exact Python verification](research/rec047b_mendel.py).
+
 See [REC-047 missing genotype audit](research/REC-047-mendel-missing-genotypes.md) and [exact JavaScript verification](research/rec047_mendel.js).
 
 See [REC-046B glide-frame audit](research/REC-046B-wright-glide-frames.md) and [JavaScript verification](research/rec046b_glide_audit.js).
