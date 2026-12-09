@@ -112,6 +112,10 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 
 | REC-042 | Cattell's 1886 colour naming times | 80 timing cells checked against table image; five candidate OCR repairs; recovered familiarity contrasts and exact additive transfer limits |
 
+| REC-043 | Chadwick's 1839–59 cotton wages and Wright's reproduction | 105 wage pairs, three candidate transmission residuals; page-image hours restore 21 digital cells; sharp fixed-mixture growth bounds |
+
+See [REC-043 wage transmission audit](research/REC-043-chadwick-wage-transmission.md) and [exact Python verification](research/rec043_chadwick_wages.py).
+
 See [REC-042 colour timing audit](research/REC-042-cattell-colour-timing.md) and [JavaScript verification](research/rec042_cattell.js).
 
 See [REC-041 prior-shift audit](research/REC-041-jevons-prior-shift.md) and [exact Python verification](research/rec041_jevons.py).
