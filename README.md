@@ -118,6 +118,9 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 
 | REC-044B | Atwater household trajectories | Four observations; explicit repeat links and denominator sensitivity; Delaney attribution corrected |
 | REC-044C | Atwater study 31 baseline and household item costs | Two conflicting printed baseline channels; efficiency directions robust under modeled rounding; two itemized budgets provisionally reconciled |
+| REC-045 | Maria Mitchell's 1847 comet coordinate provenance | Ten cross-source pairs; eight rounding-compatible, two provisional discrepancies; early spherical motion reconstructed |
+
+See [REC-045 comet crosswalk](research/REC-045-mitchell-coordinate-crosswalk.md) and [Python audit](research/rec045_mitchell.py).
 
 See [REC-044C baseline conflict](research/REC-044C-atwater-baseline-conflict.md) and [exact audit](research/rec044c_atwater_baseline.js).
 
