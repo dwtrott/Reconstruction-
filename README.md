@@ -127,6 +127,10 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 
 | REC-047B | Mendel's three-factor experiment | 27 cells cross-checked; candidate digital label conflicts; sharp relaxed 27-cell and grouped discrepancy bounds; identical near-perfect aggregates hide divergent fine structure |
 
+| REC-048 | Lovelace's 1843 Note G | Known quotient reversal; exact single and repeated fault propagation; 420 rational identities checked; semantic model, not literal emulator |
+
+See [REC-048 error propagation](research/REC-048-lovelace-error-propagation.md) and [Python verification](research/rec048_lovelace.py).
+
 See [REC-047B trihybrid aggregation audit](research/REC-047B-mendel-trihybrid-aggregation.md) and [exact Python verification](research/rec047b_mendel.py).
 
 See [REC-047 missing genotype audit](research/REC-047-mendel-missing-genotypes.md) and [exact JavaScript verification](research/rec047_mendel.js).
