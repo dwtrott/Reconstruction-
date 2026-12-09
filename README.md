@@ -90,6 +90,10 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 
 | REC-034B | Snow's 1911 staggered-histogram goodness of fit | Conditional overlap covariance; 20,000 seeded trials; nominal 5% rejection rises to 7.53%; historical boundaries unresolved |
 
+| REC-035 | Lubbock's 1882 bee colour rankings | 100 journeys, 9 series; conditional OCR repair and pairwise rank bounds; full histogram countermodels excluding block sums |
+
+See [REC-035 rank reconstruction](research/REC-035-lubbock-rank-reconstruction.md) and [Python audit](research/rec035_lubbock.py).
+
 See [REC-034B overlap calibration](research/REC-034B-rutherford-geiger-overlap-calibration.md) and [Python verification](research/rec034b_overlap.py).
 
 See [REC-034 interval reconstruction](research/REC-034-rutherford-geiger-intervals.md) and [exact JavaScript audit](research/rec034_rutherford_geiger.js).
