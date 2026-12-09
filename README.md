@@ -102,6 +102,10 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 
 | REC-037B | 1888 Victorian painters' palette survey | Ten rounded counts recoverable; carmine inconsistency; 278 conditional overlap tables; sharp 37–46 union and 27–36 multiple-use bounds |
 
+| REC-038 | Michelson–Morley 1887 quarter-turn contrasts | 102 facsimile entries, 34 means reproduced; exact conditional affine-invariant harmonic bounds; no new physical claim |
+
+See [REC-038 quarter-turn contrasts](research/REC-038-michelson-morley-quarter-contrasts.md) and [JavaScript audit](research/rec038_michelson_morley.js).
+
 See [REC-037B palette survey](research/REC-037B-palette-survey.md) and [exact JavaScript enumeration](research/rec037b_palette.js).
 
 See [REC-037 exposure transfer](research/REC-037-watercolour-exposure-transfer.md) and [Python exact audit](research/rec037_pigments.py).
