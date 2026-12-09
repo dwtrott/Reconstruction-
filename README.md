@@ -94,6 +94,10 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 
 | REC-035B | Lubbock's series-specific rank sums | All 12 pairwise endpoints attained under block constraints; exactly three local two-journey logs; full seven-colour block feasibility unresolved |
 
+| REC-035C | Lubbock's full block-constrained ranking logs | All three July 6 pairs globally feasible; verified opposite white/blue majorities (49 vs 58) with identical recovered constraints |
+
+See [REC-035C joint witnesses](research/REC-035C-lubbock-joint-witnesses.md) and [integer certificate verifier](research/rec035c_lubbock_witnesses.py).
+
 See [REC-035B block reconstruction](research/REC-035B-lubbock-block-reconstruction.md) and [Python verification](research/rec035b_lubbock_blocks.py).
 
 See [REC-035 rank reconstruction](research/REC-035-lubbock-rank-reconstruction.md) and [Python audit](research/rec035_lubbock.py).
