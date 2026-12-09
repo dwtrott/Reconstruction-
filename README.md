@@ -116,6 +116,8 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 
 | REC-044 | Atwater–Bryant New York food budgets (1896–97) | 59 study rows; confirmed group-C cost conflict; two-channel dominance and exact monotone prediction bounds |
 
+See [REC-044B household trajectories](research/REC-044B-atwater-household-trajectories.md) and [reproducible household audit](research/rec044b_households.js).
+
 See [REC-044 food budget audit](research/REC-044-atwater-food-budgets.md) and [JavaScript verification](research/rec044_atwater.js).
 
 See [REC-043 wage transmission audit](research/REC-043-chadwick-wage-transmission.md) and [exact Python verification](research/rec043_chadwick_wages.py).
