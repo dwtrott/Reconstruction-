@@ -106,6 +106,10 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 
 | REC-039 | Chadwick's 1839 London/Hereford mortality summaries (1843 supplement) | Ten class rows; two candidate transcription discrepancies; conditional age-band and common-decedent-composition bounds, not life expectancy |
 
+| REC-040 | Darwin's earthworm casting rates (1881–82) | Known erratum traced into 1882 review facsimile; later duration-summary mismatch, conditional rank reversals, exact depth consistency audit |
+
+See [REC-040 casting-rate audit](research/REC-040-darwin-worm-casting.md) and [JavaScript verification](research/rec040_worms.js).
+
 See [REC-039 age-band audit](research/REC-039-chadwick-age-bands.md) and [exact Python verification](research/rec039_chadwick.py).
 
 See [REC-038 quarter-turn contrasts](research/REC-038-michelson-morley-quarter-contrasts.md) and [JavaScript audit](research/rec038_michelson_morley.js).
