@@ -86,6 +86,10 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 
 | REC-033 | Cavendish's 1798 earth-density table | 29 row rounding checks, shared-time feasibility, 42 density-only repairs excluded; known averaging discrepancy |
 
+| REC-034 | Rutherford–Geiger's 1910 interval histograms | 236 observed cells; one interval-count contradiction, 98 minimal conditional repairs; staggered dispersion and overlap audit |
+
+See [REC-034 interval reconstruction](research/REC-034-rutherford-geiger-intervals.md) and [exact JavaScript audit](research/rec034_rutherford_geiger.js).
+
 See [REC-033 density reconstruction](research/REC-033-cavendish-density-rounding.md) and [exact JavaScript audit](research/rec033_cavendish_density.js).
 
 See [REC-032 wetting calibration](research/REC-032-joule-wetting-calibration.md) and [reproducible audit](research/rec032_joule.js).
