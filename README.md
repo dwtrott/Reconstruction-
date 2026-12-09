@@ -96,6 +96,10 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 
 | REC-035C | Lubbock's full block-constrained ranking logs | All three July 6 pairs globally feasible; verified opposite white/blue majorities (49 vs 58) with identical recovered constraints |
 
+| REC-036 | Rayleigh–Ramsay argon density and Cavendish residual | Eight method summaries reconciled; sharp rounding-only density/volume incompatibility; conditional 1785 observation bound |
+
+See [REC-036 density closure](research/REC-036-argon-density-closure.md) and [exact JavaScript audit](research/rec036_argon.js).
+
 See [REC-035C joint witnesses](research/REC-035C-lubbock-joint-witnesses.md) and [integer certificate verifier](research/rec035c_lubbock_witnesses.py).
 
 See [REC-035B block reconstruction](research/REC-035B-lubbock-block-reconstruction.md) and [Python verification](research/rec035b_lubbock_blocks.py).
