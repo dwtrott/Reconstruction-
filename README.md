@@ -168,6 +168,10 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 
 | REC-066 | Vail's printer-case frequencies and telegraph throughput (1845–47) | 26 counts and costs cross-checked in two text channels; 108-count discrepancy; exact 26-deletion repair bound and fixed-cost relabeling/resource dominance; page images pending |
 
+| REC-067 | Beaumont's paired stomach/vial timings (1833) | 44 facsimile pairs, verified erratum reverses contrast; 214 rank reversals; sharp monotone calibration obstruction |
+
+See [REC-067 paired timing audit](research/REC-067-beaumont-paired-timing.md) and [JavaScript verification](research/rec067_beaumont.js).
+
 See [REC-066 telegraph accounting audit](research/REC-066-vail-telegraph-accounting.md) and [JavaScript verification](research/rec066_vail.js).
 
 See [REC-065 table transmission audit](research/REC-065-curie-table-transmission.md) and [JavaScript verification](research/rec065_curie_tables.js).
