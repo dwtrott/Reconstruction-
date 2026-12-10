@@ -147,6 +147,10 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-057 | König's 1876 beat-tone tables and 1890 demonstration | 17 numeric rows cross-checked; single/double vibration conversion; six matched carrier targets, five later matches and ambiguous 26 Hz extension; facsimiles pending |
 | REC-058 | Shakespeare's 1623 Histories pagination | 264-side catalogue crosswalk; verified p.69 collision, conditional 70 ambiguous sides and two triple labels; copy-specific image audit pending |
 
+| REC-058B | Bodleian Folio triple-collision witnesses | Six targeted original-page markers visually checked in same-copy modern text PDFs; two within-play duplicates corroborated; image-level validation pending |
+
+See [REC-058B transcription witnesses](research/REC-058B-folio-transcription-witnesses.md) and [JavaScript anchor audit](research/rec058b_folio_anchors.js).
+
 See [REC-058 Folio page identities](research/REC-058-folio-page-identities.md) and [JavaScript crosswalk](research/rec058_folio_pages.js).
 
 See [REC-057 beat-tone unit crosswalk](research/REC-057-koenig-beat-tone-units.md) and [JavaScript verification](research/rec057_koenig.js).
