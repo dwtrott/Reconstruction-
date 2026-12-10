@@ -142,6 +142,10 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 
 | REC-055 | Tyndall's 1861 absorption and tube-calibration tables | Two printings cross-checked; direction and two calculated-column conflicts; 35 strict order agreements; exact 14.50% transfer and four concavity bounds |
 
+| REC-056 | Eaton's 1895 cloakmaker budgets | Two textual channels; candidate wage OCR repair; 31,626 conditional occupational allocations, 2 exact matches; 48/52-week budget sensitivity |
+
+See [REC-056 cloakmaker budget audit](research/REC-056-eaton-cloakmaker-budgets.md) and [exact JavaScript verification](research/rec056_cloakmakers.js).
+
 See [REC-055 absorption-shape audit](research/REC-055-tyndall-absorption-shape.md) and [exact Python verification](research/rec055_tyndall.py).
 
 See [REC-054 denominator reconciliation](research/REC-054-semmelweis-denominator-reconciliation.md) and [exact Python verification](research/rec054_semmelweis.py).
