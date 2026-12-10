@@ -164,6 +164,10 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 
 | REC-064B | Thomson's second deflection method and opposite biases | Seven facsimile rows jointly rounding-compatible; sharp relaxed common coefficient [.95,1.15]; fixed bias fails within every channel; two printed defects corroborated |
 
+| REC-065 | Curie mineral-table transmission (1898–1908) | Six page images inspected; verified digital rank corruption and duplicate row; seven label matches; conditional grouping sensitivity |
+
+See [REC-065 table transmission audit](research/REC-065-curie-table-transmission.md) and [JavaScript verification](research/rec065_curie_tables.js).
+
 See [REC-064B two-channel audit](research/REC-064B-thomson-two-channels.md) and [exact Python verification](research/rec064b_thomson.py).
 
 See [REC-064 cathode-ray closure audit](research/REC-064-thomson-cathode-closure.md) and [exact Python verification](research/rec064_thomson.py).
