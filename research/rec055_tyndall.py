@@ -17,7 +17,9 @@ rows = [
 x = [F(row[1]) for row in rows]
 y = [F(row[2]) for row in rows]
 assert all(b > a for a, b in zip(x, y))
-assert all(int(F(9,2)*a+F(1,2)) == row[3] for a,row in zip(x,rows))
+mismatches = [(row[0],int(F(9,2)*a+F(1,2)),row[3]) for a,row in zip(x,rows) if int(F(9,2)*a+F(1,2)) != row[3]]
+assert mismatches == [("Wood-spirit",119,120)]
+assert F(9,2)*(F("26.5")+F(".05")) < F("119.5")
 pairs = list(combinations(range(9),2))
 assert sum(x[i]<x[j] and y[i]<y[j] for i,j in pairs)==35
 assert sum(x[i]==x[j] and y[i]<y[j] for i,j in pairs)==1
