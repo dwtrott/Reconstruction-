@@ -172,6 +172,10 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 
 | REC-068 | Rowntree's missing widow ages (1901) | Primary page verified; 10,878 aggregate completions, sharp 41.65–79.18% older bounds, ascertainment threshold, printed family-average discrepancy |
 
+| REC-069 | Faraday–Chance lighthouse focal calibration (1860–61) | Four focal targets cross-checked; exact geometric compression radii; reproduced historical horizon fractions and identified original notebook lead |
+
+See [REC-069 lighthouse focal audit](research/REC-069-faraday-lighthouse-focus.md) and [JavaScript verification](research/rec069_faraday.js).
+
 See [REC-068 widow age audit](research/REC-068-rowntree-widow-age-bounds.md) and [JavaScript verification](research/rec068_rowntree.js).
 
 See [REC-067 paired timing audit](research/REC-067-beaumont-paired-timing.md) and [JavaScript verification](research/rec067_beaumont.js).
