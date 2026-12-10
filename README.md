@@ -151,6 +151,10 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 
 | REC-059 | Maxwell's 1855 colour-top equations | Three printed PC values visually verified; both 33 and 34 branches have exact strict-rounding holdout witnesses; illuminant contrast quantified |
 
+| REC-060 | Jacobi's 1877–78 exercise-capacity survey | Textual pilot; historical imputation increases healthy-section contrast from 0.25 to 1.036 miles; exact common-coding sign sensitivity; facsimile pending |
+
+See [REC-060 exercise imputation audit](research/REC-060-jacobi-exercise-imputation.md) and [exact JavaScript verification](research/rec060_jacobi.js).
+
 See [REC-059 colour-top rounding audit](research/REC-059-maxwell-colour-rounding.md) and [exact JavaScript verification](research/rec059_maxwell.js).
 
 See [REC-058B transcription witnesses](research/REC-058B-folio-transcription-witnesses.md) and [JavaScript anchor audit](research/rec058b_folio_anchors.js).
