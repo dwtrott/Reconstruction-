@@ -134,6 +134,10 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-050 | Wallace's 1865 butterfly island incidences | 369 cells reconstructed; five summary conflicts; exact Borneo endemism contradiction and ten-cell conditional repair bound; affinity ordering survives |
 | REC-051 | Somerville's 1825 solar-magnetism experiments | 16 dated exposures checked against page images; endpoint dependence, conditional 1/30 vs 1/5 allocation benchmarks and exact omission bounds; known replication failures |
 
+| REC-052 | Cambridge–Greenwich telegraphic longitude (1853–55) | Four crossed reductions; exact 15 ms additive obstruction; count-weighting test and later revision outside convex hull; facsimiles pending |
+
+See [REC-052 longitude audit](research/REC-052-telegraph-longitude.md) and [JavaScript verification](research/rec052_telegraph.js).
+
 See [REC-051 Somerville endpoint and allocation audit](research/REC-051-somerville-magnetism-endpoints.md) and [JavaScript verification](research/rec051_somerville.js).
 
 See [REC-050 Wallace incidence audit](research/REC-050-wallace-island-incidence.md) and [JavaScript verification](research/rec050_wallace.js).
