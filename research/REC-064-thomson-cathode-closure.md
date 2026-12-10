@@ -1,0 +1,25 @@
+# REC-064 — Arithmetic closure of Thomson's cathode-ray table
+
+Date: 2026-12-10. Status: facsimile-backed bounded pilot; historical repair hypotheses only.
+
+## Evidence and provenance
+J. J. Thomson, “Cathode Rays,” Philosophical Magazine 5th series 44 (1897), 293–316, DOI https://doi.org/10.1080/14786449708621070. Scan at https://staff.emu.edu.tr/huriyegursel/en/Documents/J.%20J.%20Thomson%201897.pdf (PDF zero-based pages 11, 14, 15 = printed 303, 306, 307). Visually inspected all three. The 26 rows are transcribed in [rec064_thomson.py](rec064_thomson.py), retaining printed significant-place resolution and duplicate rows. Cross-check https://web2.lemoyne.edu/~giunta/thomson1897.html (Giunta transcription) and https://en.wikisource.org/wiki/Cathode_Rays (Wikisource transcription). Both digital versions give 7 rather than apparent printed .7 for tube 1 air row 6; both retain the hydrogen exponent 12 in row 8. Wikisource has other formatting artifacts, not treated as original evidence. Other PDF mirrors failed direct retrieval. These witnesses represent the same publication, not independent experiments. Row 6 decimal point is a visual reading, subject to second-facsimile confirmation.
+
+## Model and exact test
+Thomson's own nonrelativistic equations (p303) are v=2(W/Q)/I and m/e=I²/[2(W/Q)]. Define A=(W/Q)/10^11, C=(m/e)/10^-7 and V=v/10^9. Then I=100CV and 200A=IV. Let subscripts L,U denote closed rounding intervals; use half a displayed last place for A,C,V, and first ±0.5, then deliberately broader ±5 for integer I. These are publication-rounding hypotheses, not measurement confidence intervals. For any positive V, I must lie in the intersection of three intervals [IL,IU], [100CL V,100CU V], [200AL/V,200AU/V]. Pairwise overlap of intervals is sufficient. Hence define L=max(VL,IL/(100CU),200AL/IU), U=min(VU,IU/(100CL),200AU/IL). Exact necessary-and-sufficient condition is max(L²,2AL/CU) <= min(U²,2AU/CL). All quantities positive for this dataset. The script checks it with rational arithmetic. This tests joint closure, not merely independent residuals.
+
+## Results
+Global rows numbered top to bottom, including duplicates (Tube 1 = 1–12; Tube 2 = 13–23; Tube 3 = 24–26).
+- Strict integer I rounding: 16/26 feasible; incompatible rows 6,8,10,11,12,14,18,19,22,24.
+- Broad I rounding: 21/26 feasible; incompatible rows 6,8,10,14,18.
+- Tube 1 air row 6: A=10,I=285,C=.4, printed V=.7; central equation gives V=7.01754. Next row has identical inputs and V=7. Candidate decimal correction to 7 restores joint feasibility even under strict rounding; digital versions already read 7. No inference that duplicated rows are independent.
+- Tube 1 hydrogen row 8: A=60,I=205,C=.35,V=6; central equations yield V=58.5366, C=.0350208. Changing only W/Q from 6×10^12 to 6×10^11 restores strict closure; the resulting central values are V=5.85366 and C=.350208. This is an economical candidate exponent repair, not a recovered laboratory value.
+- Remaining broad-model incompatible global rows 10,14,18: central calculated V=6.46154,4.51282,2.70270 versus printed 7.5,4.1,2.5. No unique correction proposed.
+
+All three Tube 3 printed C intervals lie above all 23 Tube 1/2 intervals: minimum lower endpoint .65 versus maximum upper endpoint .635; gap .015 in units of 10^-7. This is an exact descriptive result conditional on rounding, not an inferential claim. Thomson explicitly attributed the lower slit-tube readings to charge leakage (p307). If collected Q is fraction alpha of true Q while W and I are unbiased, the equations imply C_observed=alpha*C_true and V_observed=V_true/alpha. Thus the leakage-only model cannot uniquely recover C_true with unconstrained alpha; every common C_true at least the largest actual observed C is algebraically possible. This is a hypothetical mechanism, not an independent verification of leakage or a modern electron mass measurement.
+
+## Prior work and limits
+Thomson himself discusses systematic uncertainties and leakage, including up to roughly 20% variation in inferred curvature from spot selection (pp304–307). See Isobel Falconer (1997), https://doi.org/10.1088/0031-9120/32/4/015, for historical context; and https://plato.stanford.edu/entries/physics-experiment/app7.html for the multi-channel evidence argument. This audit does not overturn discovery of the electron, establish novelty, estimate uncertainty in the original measurements, or imply the printed calculations were exact before rounding. Distinguish algebraic constraints from physical error. No original laboratory notebooks or contemporary errata examined. Other plausible digit changes or simultaneous changes are not ruled out.
+
+## Reproduction and next steps
+Run python research/rec064_thomson.py. Preserve printed values and repairs as separate channels. Next: seek another independently digitized copy and the 1897 preliminary report or notebooks, check contemporary errata, then compare the second (deflection-only) method rather than repeatedly fitting these rows. Pause repair claims until a documentary witness is located.
