@@ -138,6 +138,10 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 
 | REC-053 | Beethoven Ninth Symphony 1827 metronome units | 15 facsimile pairs; 12 exact agreements on selected branch; sharp 57-click/min additive obstruction, 42 retaining 96; established variants credited |
 
+| REC-054 | Semmelweis's 1847 maternal mortality denominators | Known February error; two rounding-compatible repairs; exact 6,786-allocation conditional bounds; pooled decline robust, early-baseline sign sensitive in relaxed model |
+
+See [REC-054 denominator reconciliation](research/REC-054-semmelweis-denominator-reconciliation.md) and [exact Python verification](research/rec054_semmelweis.py).
+
 See [REC-053 tempo-unit crosswalk](research/REC-053-beethoven-tempo-units.md) and [JavaScript verification](research/rec053_beethoven_tempo.js).
 
 See [REC-052 longitude audit](research/REC-052-telegraph-longitude.md) and [JavaScript verification](research/rec052_telegraph.js).
