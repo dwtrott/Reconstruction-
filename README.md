@@ -153,6 +153,10 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 
 | REC-060 | Jacobi's 1877–78 exercise-capacity survey | Textual pilot; historical imputation increases healthy-section contrast from 0.25 to 1.036 miles; exact common-coding sign sensitivity; facsimile pending |
 
+| REC-061 | Stroop's 1935 practice experiment | 42 mean cells checked in two scans; three rounding-incompatible pooled means; conditional lower bound of five joint gain/loss participants; relative vs absolute dispersion |
+
+See [REC-061 practice closure audit](research/REC-061-stroop-practice-closure.md) and [exact Python verification](research/rec061_stroop.py).
+
 See [REC-060 exercise imputation audit](research/REC-060-jacobi-exercise-imputation.md) and [exact JavaScript verification](research/rec060_jacobi.js).
 
 See [REC-059 colour-top rounding audit](research/REC-059-maxwell-colour-rounding.md) and [exact JavaScript verification](research/rec059_maxwell.js).
