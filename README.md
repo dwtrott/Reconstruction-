@@ -145,6 +145,9 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-056 | Eaton's 1895 cloakmaker budgets | Two textual channels; candidate wage OCR repair; 31,626 conditional occupational allocations, 2 exact matches; 48/52-week budget sensitivity |
 
 | REC-057 | König's 1876 beat-tone tables and 1890 demonstration | 17 numeric rows cross-checked; single/double vibration conversion; six matched carrier targets, five later matches and ambiguous 26 Hz extension; facsimiles pending |
+| REC-058 | Shakespeare's 1623 Histories pagination | 264-side catalogue crosswalk; verified p.69 collision, conditional 70 ambiguous sides and two triple labels; copy-specific image audit pending |
+
+See [REC-058 Folio page identities](research/REC-058-folio-page-identities.md) and [JavaScript crosswalk](research/rec058_folio_pages.js).
 
 See [REC-057 beat-tone unit crosswalk](research/REC-057-koenig-beat-tone-units.md) and [JavaScript verification](research/rec057_koenig.js).
 
