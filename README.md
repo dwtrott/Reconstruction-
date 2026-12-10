@@ -149,6 +149,10 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 
 | REC-058B | Bodleian Folio triple-collision witnesses | Six targeted original-page markers visually checked in same-copy modern text PDFs; two within-play duplicates corroborated; image-level validation pending |
 
+| REC-059 | Maxwell's 1855 colour-top equations | Three printed PC values visually verified; both 33 and 34 branches have exact strict-rounding holdout witnesses; illuminant contrast quantified |
+
+See [REC-059 colour-top rounding audit](research/REC-059-maxwell-colour-rounding.md) and [exact JavaScript verification](research/rec059_maxwell.js).
+
 See [REC-058B transcription witnesses](research/REC-058B-folio-transcription-witnesses.md) and [JavaScript anchor audit](research/rec058b_folio_anchors.js).
 
 See [REC-058 Folio page identities](research/REC-058-folio-page-identities.md) and [JavaScript crosswalk](research/rec058_folio_pages.js).
