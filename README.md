@@ -136,6 +136,10 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 
 | REC-052 | Cambridge–Greenwich telegraphic longitude (1853–55) | Four crossed reductions; exact 15 ms additive obstruction; count-weighting test and later revision outside convex hull; facsimiles pending |
 
+| REC-053 | Beethoven Ninth Symphony 1827 metronome units | 15 facsimile pairs; 12 exact agreements on selected branch; sharp 57-click/min additive obstruction, 42 retaining 96; established variants credited |
+
+See [REC-053 tempo-unit crosswalk](research/REC-053-beethoven-tempo-units.md) and [JavaScript verification](research/rec053_beethoven_tempo.js).
+
 See [REC-052 longitude audit](research/REC-052-telegraph-longitude.md) and [JavaScript verification](research/rec052_telegraph.js).
 
 See [REC-051 Somerville endpoint and allocation audit](research/REC-051-somerville-magnetism-endpoints.md) and [JavaScript verification](research/rec051_somerville.js).
