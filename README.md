@@ -170,6 +170,10 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 
 | REC-067 | Beaumont's paired stomach/vial timings (1833) | 44 facsimile pairs, verified erratum reverses contrast; 214 rank reversals; sharp monotone calibration obstruction |
 
+| REC-068 | Rowntree's missing widow ages (1901) | Primary page verified; 10,878 aggregate completions, sharp 41.65–79.18% older bounds, ascertainment threshold, printed family-average discrepancy |
+
+See [REC-068 widow age audit](research/REC-068-rowntree-widow-age-bounds.md) and [JavaScript verification](research/rec068_rowntree.js).
+
 See [REC-067 paired timing audit](research/REC-067-beaumont-paired-timing.md) and [JavaScript verification](research/rec067_beaumont.js).
 
 See [REC-066 telegraph accounting audit](research/REC-066-vail-telegraph-accounting.md) and [JavaScript verification](research/rec066_vail.js).
