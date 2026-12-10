@@ -158,6 +158,10 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-062 | Petrie's 1883 Egyptian weight standards | 16 provisional rows; 13 exact denomination aliases, sharp 3.873% fit; royal mass provenance and six inscribed comparison weights |
 | REC-062B | Petrie's seven glass scarabs and chance-coverage argument | Seven provisional rows; candidate mean discrepancy; exact null sensitivity and sharp dependence bounds; facsimile and sampling frame pending |
 
+| REC-063 | Playfair's 1801 statistical graphics | Three full table subsets and 12 small-state area/population pairs visually checked; exact conditional denominator gaps and chart coverage audit |
+
+See [REC-063 chart denominator audit](research/REC-063-playfair-chart-denominators.md) and [exact Python verification](research/rec063_playfair.py).
+
 See [REC-062B scarab null audit](research/REC-062B-scarab-chance-coverage.md) and [exact Python verification](research/rec062b_scarab_null.py).
 
 See [REC-062 weight denomination audit](research/REC-062-petrie-weight-alias.md) and [JavaScript verification](research/rec062_petrie_weights.js).
