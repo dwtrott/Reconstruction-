@@ -160,6 +160,10 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 
 | REC-063 | Playfair's 1801 statistical graphics | Three full table subsets and 12 small-state area/population pairs visually checked; exact conditional denominator gaps and chart coverage audit |
 
+| REC-064 | Thomson's 1897 cathode-ray table | 26 facsimile rows; exact joint rounding audit; two candidate decimal/exponent repairs; robust Tube 3 separation |
+
+See [REC-064 cathode-ray closure audit](research/REC-064-thomson-cathode-closure.md) and [exact Python verification](research/rec064_thomson.py).
+
 See [REC-063 chart denominator audit](research/REC-063-playfair-chart-denominators.md) and [exact Python verification](research/rec063_playfair.py).
 
 See [REC-062B scarab null audit](research/REC-062B-scarab-chance-coverage.md) and [exact Python verification](research/rec062b_scarab_null.py).
