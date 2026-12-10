@@ -132,6 +132,9 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-049 | Galton's 1907 ox forecasts | 19 printed rows checked; 90th-centile conflict; 90 worksheet ranks recovered; exact conditional 49–87 median-beating guesses; prior Wallis corrections credited |
 
 | REC-050 | Wallace's 1865 butterfly island incidences | 369 cells reconstructed; five summary conflicts; exact Borneo endemism contradiction and ten-cell conditional repair bound; affinity ordering survives |
+| REC-051 | Somerville's 1825 solar-magnetism experiments | 16 dated exposures checked against page images; endpoint dependence, conditional 1/30 vs 1/5 allocation benchmarks and exact omission bounds; known replication failures |
+
+See [REC-051 Somerville endpoint and allocation audit](research/REC-051-somerville-magnetism-endpoints.md) and [JavaScript verification](research/rec051_somerville.js).
 
 See [REC-050 Wallace incidence audit](research/REC-050-wallace-island-incidence.md) and [JavaScript verification](research/rec050_wallace.js).
 
