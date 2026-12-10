@@ -166,6 +166,10 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 
 | REC-065 | Curie mineral-table transmission (1898–1908) | Six page images inspected; verified digital rank corruption and duplicate row; seven label matches; conditional grouping sensitivity |
 
+| REC-066 | Vail's printer-case frequencies and telegraph throughput (1845–47) | 26 counts and costs cross-checked in two text channels; 108-count discrepancy; exact 26-deletion repair bound and fixed-cost relabeling/resource dominance; page images pending |
+
+See [REC-066 telegraph accounting audit](research/REC-066-vail-telegraph-accounting.md) and [JavaScript verification](research/rec066_vail.js).
+
 See [REC-065 table transmission audit](research/REC-065-curie-table-transmission.md) and [JavaScript verification](research/rec065_curie_tables.js).
 
 See [REC-064B two-channel audit](research/REC-064B-thomson-two-channels.md) and [exact Python verification](research/rec064b_thomson.py).
