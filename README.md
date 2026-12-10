@@ -162,6 +162,10 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 
 | REC-064 | Thomson's 1897 cathode-ray table | 26 facsimile rows; exact joint rounding audit; two candidate decimal/exponent repairs; robust Tube 3 separation |
 
+| REC-064B | Thomson's second deflection method and opposite biases | Seven facsimile rows jointly rounding-compatible; sharp relaxed common coefficient [.95,1.15]; fixed bias fails within every channel; two printed defects corroborated |
+
+See [REC-064B two-channel audit](research/REC-064B-thomson-two-channels.md) and [exact Python verification](research/rec064b_thomson.py).
+
 See [REC-064 cathode-ray closure audit](research/REC-064-thomson-cathode-closure.md) and [exact Python verification](research/rec064_thomson.py).
 
 See [REC-063 chart denominator audit](research/REC-063-playfair-chart-denominators.md) and [exact Python verification](research/rec063_playfair.py).
