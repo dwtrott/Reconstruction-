@@ -155,6 +155,10 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 
 | REC-061 | Stroop's 1935 practice experiment | 42 mean cells checked in two scans; three rounding-incompatible pooled means; conditional lower bound of five joint gain/loss participants; relative vs absolute dispersion |
 
+| REC-062 | Petrie's 1883 Egyptian weight standards | 16 provisional rows; 13 exact denomination aliases, sharp 3.873% fit; royal mass provenance and six inscribed comparison weights |
+
+See [REC-062 weight denomination audit](research/REC-062-petrie-weight-alias.md) and [JavaScript verification](research/rec062_petrie_weights.js).
+
 See [REC-061 practice closure audit](research/REC-061-stroop-practice-closure.md) and [exact Python verification](research/rec061_stroop.py).
 
 See [REC-060 exercise imputation audit](research/REC-060-jacobi-exercise-imputation.md) and [exact JavaScript verification](research/rec060_jacobi.js).
