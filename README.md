@@ -131,6 +131,10 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 
 | REC-049 | Galton's 1907 ox forecasts | 19 printed rows checked; 90th-centile conflict; 90 worksheet ranks recovered; exact conditional 49–87 median-beating guesses; prior Wallis corrections credited |
 
+| REC-050 | Wallace's 1865 butterfly island incidences | 369 cells reconstructed; five summary conflicts; exact Borneo endemism contradiction and ten-cell conditional repair bound; affinity ordering survives |
+
+See [REC-050 Wallace incidence audit](research/REC-050-wallace-island-incidence.md) and [JavaScript verification](research/rec050_wallace.js).
+
 See [REC-049 partial-rank recovery](research/REC-049-galton-ox-partial-ranks.md) and [JavaScript audit](research/rec049_galton_ox.js).
 
 See [REC-048 error propagation](research/REC-048-lovelace-error-propagation.md) and [Python verification](research/rec048_lovelace.py).
