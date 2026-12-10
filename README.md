@@ -140,6 +140,10 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 
 | REC-054 | Semmelweis's 1847 maternal mortality denominators | Known February error; two rounding-compatible repairs; exact 6,786-allocation conditional bounds; pooled decline robust, early-baseline sign sensitive in relaxed model |
 
+| REC-055 | Tyndall's 1861 absorption and tube-calibration tables | Two printings cross-checked; direction and two calculated-column conflicts; 35 strict order agreements; exact 14.50% transfer and four concavity bounds |
+
+See [REC-055 absorption-shape audit](research/REC-055-tyndall-absorption-shape.md) and [exact Python verification](research/rec055_tyndall.py).
+
 See [REC-054 denominator reconciliation](research/REC-054-semmelweis-denominator-reconciliation.md) and [exact Python verification](research/rec054_semmelweis.py).
 
 See [REC-053 tempo-unit crosswalk](research/REC-053-beethoven-tempo-units.md) and [JavaScript verification](research/rec053_beethoven_tempo.js).
