@@ -129,6 +129,10 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 
 | REC-048 | Lovelace's 1843 Note G | Known quotient reversal; exact single and repeated fault propagation; 420 rational identities checked; semantic model, not literal emulator |
 
+| REC-049 | Galton's 1907 ox forecasts | 19 printed rows checked; 90th-centile conflict; 90 worksheet ranks recovered; exact conditional 49–87 median-beating guesses; prior Wallis corrections credited |
+
+See [REC-049 partial-rank recovery](research/REC-049-galton-ox-partial-ranks.md) and [JavaScript audit](research/rec049_galton_ox.js).
+
 See [REC-048 error propagation](research/REC-048-lovelace-error-propagation.md) and [Python verification](research/rec048_lovelace.py).
 
 See [REC-047B trihybrid aggregation audit](research/REC-047B-mendel-trihybrid-aggregation.md) and [exact Python verification](research/rec047b_mendel.py).
