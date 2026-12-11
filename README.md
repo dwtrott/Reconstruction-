@@ -180,6 +180,10 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 
 | REC-072 | Du Bois's 1896 family-size and co-residence counts | Original table visually checked; two percentage conflicts, conditional 5.08 denominator mismatch; two same-total household countermodels; original footnote pending |
 
+| REC-073 | Yerkes–Dodson learning endpoints (1908) | 40 summary scores verified against detail tables; four incomplete outcomes, missing censor marker, exact 85-trial matched contrast and 21.25-trial additive obstruction |
+
+See [REC-073 endpoint audit](research/REC-073-yerkes-dodson-endpoints.md) and [JavaScript verification](research/rec073_yerkes_dodson.js).
+
 See [REC-072 family denominator audit](research/REC-072-dubois-family-denominators.md) and [JavaScript verification](research/rec072_dubois_families.js).
 
 See [REC-071 plesiosaur provenance audit](research/REC-071-anning-plesiosaur-provenance.md) and [JavaScript verification](research/rec071_anning.js).
