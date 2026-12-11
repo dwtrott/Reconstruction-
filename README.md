@@ -194,6 +194,9 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-078 | FitzRoy-era storm-warning timing and scoring | 21 port-year rows, 661 reports; unique summary split and December control suggest timing-header shift; exact endpoint rank reversals; facsimile pending |
 
 | REC-079 | Maskelyne–Hutton Schiehallion baseline calibration (1775–78) | Eight pages visually checked; factor-12 hypothesis matches both base reductions; 20 stellar differences and six matched stars; exact conditional offset bound |
+| REC-080 | Edinburgh–London hat-shop measurement table (1817) | 26 percentages checked in two printings; missing-denominator inverse problem, three-cell London repair bound (N≤5000), sharp conditional tail/mean bounds |
+
+See [REC-080 hat-shop denominator audit](research/REC-080-hatshop-denominators.md) and [exact JavaScript verification](research/rec080_hatshop.js).
 
 See [REC-079 calibration audit](research/REC-079-schiehallion-calibration.md) and [JavaScript verification](research/rec079_schiehallion.js).
 
