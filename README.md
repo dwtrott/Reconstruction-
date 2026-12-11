@@ -200,6 +200,10 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-082 | Densmore's 1910 melodic classification linkage | 180 aggregate classifications facsimile-checked; 414,720 feasible joint-count vectors, one detail join narrows bounds; timing-code conflict provisional; community access respected |
 | REC-083 | Fizeau's moving-water fringe observations (1851–59) | 19 readings and deviations visually checked; 1851/1859 velocity discrepancy; 74,750,940 conditional label assignments and sharp mean-contrast bounds; original notes located |
 
+| REC-084 | Rayleigh's 1879 organ-pipe coupling | 23 readings facsimile-verified; all four joint means outside solo pitch hull, exact convex/odd-coupling repair radii; notebooks located |
+
+See [REC-084 organ-pipe coupling audit](research/REC-084-rayleigh-organ-pipe-coupling.md) and [exact JavaScript verification](research/rec084_rayleigh_pipes.js).
+
 See [REC-083 velocity-label audit](research/REC-083-fizeau-missing-velocity-labels.md) and [JavaScript verification](research/rec083_fizeau.js).
 
 See [REC-082 classification linkage](research/REC-082-densmore-classification-linkage.md) and [executable verification](research/rec082_densmore.js).
