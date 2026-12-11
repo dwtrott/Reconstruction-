@@ -182,6 +182,10 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 
 | REC-073 | Yerkes–Dodson learning endpoints (1908) | 40 summary scores verified against detail tables; four incomplete outcomes, missing censor marker, exact 85-trial matched contrast and 21.25-trial additive obstruction |
 
+| REC-074 | Krakatoa 1883 first pressure-wave circuits (1888 report) | 80 circuit rates and 37 matched stations; two digital errors verified; all rates match staged rounding; exact endpoint sensitivity bounds |
+
+See [REC-074 circuit rounding audit](research/REC-074-krakatoa-circuit-rounding.md) and [exact Python verification](research/rec074_krakatoa.py).
+
 See [REC-073 endpoint audit](research/REC-073-yerkes-dodson-endpoints.md) and [JavaScript verification](research/rec073_yerkes_dodson.js).
 
 See [REC-072 family denominator audit](research/REC-072-dubois-family-denominators.md) and [JavaScript verification](research/rec072_dubois_families.js).
