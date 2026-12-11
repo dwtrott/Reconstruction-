@@ -203,6 +203,9 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-084 | Rayleigh's 1879 organ-pipe coupling | 23 readings facsimile-verified; all four joint means outside solo pitch hull, exact convex/odd-coupling repair radii; notebooks located |
 | REC-085 | Perrin–Chaudesaigues Brownian displacement (1909) | 24 cells checked against 1912 facsimile; known weighted erratum reproduced; two conditional formula-closure outliers, sharp affine repair bounds; histogram cohort mismatch and notebooks lead |
 | REC-086 | Booth's 1891 London poverty summaries | 88 extracted count cells; conditional 20-person total repair; two 30.7% vectors differ; exact missing-linkage and institutional denominator bounds; facsimiles pending |
+| REC-087 | Lavoisier–Laplace ice calorimetry (1783) | Two direct runs and indirect estimate reconciled; sharp conditional fixed-offset obstruction; 1892/1894 gas-volume conflict, two closures incompatible; original witnesses pending |
+
+See [REC-087 calorimetry closure audit](research/REC-087-lavoisier-calorimetry-closure.md) and [JavaScript verification](research/rec087_lavoisier.js).
 
 See [REC-086 poverty marginals audit](research/REC-086-booth-poverty-marginals.md) and [JavaScript verification](research/rec086_booth.js).
 
