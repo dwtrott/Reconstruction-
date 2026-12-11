@@ -186,6 +186,10 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 
 | REC-075 | 1867 song provenance and missing repertoire | 136 entries coded from original contents; verified two-title index swap and printed cross-reference error; Bahamas textual parallel, tune unresolved |
 
+| REC-076 | Sekiya's 1885 seismogram summary and derived acceleration | 21 provisional numeric rows; two candidate transcription repairs, staged calculation audit, robust proxy reversal and exact periodic waveform nonidentifiability; traces pending |
+
+See [REC-076 acceleration audit](research/REC-076-sekiya-derived-acceleration.md) and [JavaScript verification](research/rec076_sekiya.js).
+
 See [REC-075 song provenance audit](research/REC-075-slave-songs-provenance.md) and [JavaScript verification](research/rec075_slave_songs.js).
 
 See [REC-074 circuit rounding audit](research/REC-074-krakatoa-circuit-rounding.md) and [exact Python verification](research/rec074_krakatoa.py).
