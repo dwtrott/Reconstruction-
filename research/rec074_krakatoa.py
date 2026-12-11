@@ -102,3 +102,25 @@ assert sum(g=='Europe' and d>40 for _,g,d,_ in pairs)==22
 assert sum(g=='North America/Caribbean' and d>240 for _,g,d,_ in pairs)==5
 # Constant station clock shift cancels. Independent endpoint errors bounded
 # by e minutes move the contrast by at most 4e; both extrema attainable.
+
+# Distinguish two numerical pipelines: direct reciprocal of minute endpoint
+# difference vs reciprocal of already rounded decimal-hour interval.
+direct_misses=[]
+staged_misses=[]
+for name,i,iii,ii,iv,a,b in rows:
+    for direction,start,end,p in [('I–III',i,iii,a),('II–IV',ii,iv,b)]:
+        if p=='-':
+            continue
+        t,v=map(int,p.split(','))
+        d=minutes(end)-minutes(start)
+        if abs(F(21600,d)-F(v,100))>F(1,200):
+            direct_misses.append((name,direction))
+        if abs(F(36000,t)-F(v,100))>F(1,200):
+            staged_misses.append((name,direction))
+assert len(direct_misses)==10 and not staged_misses
+print('direct misses:',direct_misses,'staged misses:',staged_misses)
+# Cross-table controls for two verified digital text errors. The 03:32
+# printed epoch is only a nominal reference for these controls.
+assert abs(F(minutes('12:18')-212,60)-F(877,100))<=F(1,200)
+assert abs(F(minutes('28:55')-212,60)-F(2538,100))<=F(1,200)
+assert abs(F(minutes('28:55')-212,60)-F(2588,100))>F(1,200)
