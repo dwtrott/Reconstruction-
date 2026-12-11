@@ -176,6 +176,10 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 
 | REC-070 | Pockels wave persistence and wetting controls (1891–1914) | Documented October reinterpretation; exact affine/hinge bounds on seven provisional means; 72 separated later angle comparisons; original scans pending |
 
+| REC-071 | Anning's 1823 plesiosaur dimensions, price and object provenance | Seven historical dimensional claims; sharp conditional 4/3-inch closure tolerance; price and collection-date conflicts; manuscript/model pending |
+
+See [REC-071 plesiosaur provenance audit](research/REC-071-anning-plesiosaur-provenance.md) and [JavaScript verification](research/rec071_anning.js).
+
 See [REC-070 wetting and correction audit](research/REC-070-pockels-wetting-controls.md) and [JavaScript verification](research/rec070_pockels.js).
 
 See [REC-069 lighthouse focal audit](research/REC-069-faraday-lighthouse-focus.md) and [JavaScript verification](research/rec069_faraday.js).
