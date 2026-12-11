@@ -205,6 +205,10 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-086 | Booth's 1891 London poverty summaries | 88 extracted count cells; conditional 20-person total repair; two 30.7% vectors differ; exact missing-linkage and institutional denominator bounds; facsimiles pending |
 | REC-087 | Lavoisier–Laplace ice calorimetry (1783) | Two direct runs and indirect estimate reconciled; sharp conditional fixed-offset obstruction; 1892/1894 gas-volume conflict, two closures incompatible; original witnesses pending |
 
+| REC-088 | Dulong–Petit atomic heat table (1819) and later transmission | 39 primary cells visually verified; three 2026 printed divergences; known platinum conflict and exact repair grid; unique conditional rational-factor band |
+
+See [REC-088 table transmission audit](research/REC-088-dulong-petit-transmission.md) and [exact Python verification](research/rec088_dulong.py).
+
 See [REC-087 calorimetry closure audit](research/REC-087-lavoisier-calorimetry-closure.md) and [JavaScript verification](research/rec087_lavoisier.js).
 
 See [REC-086 poverty marginals audit](research/REC-086-booth-poverty-marginals.md) and [JavaScript verification](research/rec086_booth.js).
