@@ -208,8 +208,11 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-088B | Potter's 1831 paired calorimetry and coin-alloy objection | Eight paired rows; two tin reversals; sharp common-bias repair and conditional alloy bounds; English facsimile pending |
 | REC-089 | Hubble's 1929 luminosity checks and distance provenance | 46 rows facsimile-checked; 20/21 nominal distance closures; NGC 404 and Virgo cohort sensitivity; AM/GM dependence and absolute-scale invariance |
 | REC-090 | Blondlot's 1904 N-ray wavelength claims | 16 wavelength cells cross-checked across textual witnesses; sharp per-grating error floor; conditional common-weight reconstruction; facsimile pending |
+| REC-091 | Austen's cancelled Persuasion ending | Six facsimiles checked; anchored reading order, 52 unit inversions, dialogue retention and patch-layer comparison |
 
 See [REC-088 table transmission audit](research/REC-088-dulong-petit-transmission.md) and [exact Python verification](research/rec088_dulong.py).
+
+See [REC-091 manuscript reading-order audit](research/REC-091-austen-reading-order.md) and [executable verification](research/rec091_austen.js).
 
 See [REC-090 wavelength consistency audit](research/REC-090-blondlot-wavelength-consistency.md) and [exact Python verification](research/rec090_blondlot.py).
 
