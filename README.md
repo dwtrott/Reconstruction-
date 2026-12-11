@@ -178,6 +178,10 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 
 | REC-071 | Anning's 1823 plesiosaur dimensions, price and object provenance | Seven historical dimensional claims; sharp conditional 4/3-inch closure tolerance; price and collection-date conflicts; manuscript/model pending |
 
+| REC-072 | Du Bois's 1896 family-size and co-residence counts | Original table visually checked; two percentage conflicts, conditional 5.08 denominator mismatch; two same-total household countermodels; original footnote pending |
+
+See [REC-072 family denominator audit](research/REC-072-dubois-family-denominators.md) and [JavaScript verification](research/rec072_dubois_families.js).
+
 See [REC-071 plesiosaur provenance audit](research/REC-071-anning-plesiosaur-provenance.md) and [JavaScript verification](research/rec071_anning.js).
 
 See [REC-070 wetting and correction audit](research/REC-070-pockels-wetting-controls.md) and [JavaScript verification](research/rec070_pockels.js).
