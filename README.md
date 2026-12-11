@@ -193,6 +193,10 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-077 | Sobral eclipse vector erratum and radial reduction (1919–20) | 196 readings and 28 means visually checked; all 14 components and seven radial values reconcile after documented sign repair; conditional offset robustness |
 | REC-078 | FitzRoy-era storm-warning timing and scoring | 21 port-year rows, 661 reports; unique summary split and December control suggest timing-header shift; exact endpoint rank reversals; facsimile pending |
 
+| REC-079 | Maskelyne–Hutton Schiehallion baseline calibration (1775–78) | Eight pages visually checked; factor-12 hypothesis matches both base reductions; 20 stellar differences and six matched stars; exact conditional offset bound |
+
+See [REC-079 calibration audit](research/REC-079-schiehallion-calibration.md) and [JavaScript verification](research/rec079_schiehallion.js).
+
 See [REC-078 warning timing audit](research/REC-078-fitzroy-warning-timing.md) and [JavaScript verification](research/rec078_fitzroy.js).
 
 See [REC-077 eclipse erratum audit](research/REC-077-sobral-eclipse-erratum.md) and [executable verification](research/rec077_eclipse.js).
