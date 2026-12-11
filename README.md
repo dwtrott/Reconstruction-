@@ -197,6 +197,9 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-080 | Edinburgh–London hat-shop measurement table (1817) | 26 percentages checked in two printings; missing-denominator inverse problem, three-cell London repair bound (N≤5000), sharp conditional tail/mean bounds |
 
 | REC-081 | Mayhew's London costermonger count estimators (1851–61) | Five market and 16 route cells cross-checked; divergent textual subtotals and family estimates; literal third-method closure and sharp conditional coverage bounds; facsimiles pending |
+| REC-082 | Densmore's 1910 melodic classification linkage | 180 aggregate classifications facsimile-checked; 414,720 feasible joint-count vectors, one detail join narrows bounds; timing-code conflict provisional; community access respected |
+
+See [REC-082 classification linkage](research/REC-082-densmore-classification-linkage.md) and [executable verification](research/rec082_densmore.js).
 
 See [REC-081 count estimator audit](research/REC-081-mayhew-coster-counts.md) and [JavaScript verification](research/rec081_mayhew.js).
 
