@@ -206,8 +206,11 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-087 | Lavoisier–Laplace ice calorimetry (1783) | Two direct runs and indirect estimate reconciled; sharp conditional fixed-offset obstruction; 1892/1894 gas-volume conflict, two closures incompatible; original witnesses pending |
 | REC-088 | Dulong–Petit atomic heat table (1819) and later transmission | 39 primary cells visually verified; three 2026 printed divergences; known platinum conflict and exact repair grid; unique conditional rational-factor band |
 | REC-088B | Potter's 1831 paired calorimetry and coin-alloy objection | Eight paired rows; two tin reversals; sharp common-bias repair and conditional alloy bounds; English facsimile pending |
+| REC-089 | Hubble's 1929 luminosity checks and distance provenance | 46 rows facsimile-checked; 20/21 nominal distance closures; NGC 404 and Virgo cohort sensitivity; AM/GM dependence and absolute-scale invariance |
 
 See [REC-088 table transmission audit](research/REC-088-dulong-petit-transmission.md) and [exact Python verification](research/rec088_dulong.py).
+
+See [REC-089 luminosity audit](research/REC-089-hubble-luminosity-checks.md) and [JavaScript verification](research/rec089_hubble.js).
 
 See [REC-088B paired calorimetry audit](research/REC-088B-potter-paired-calorimetry.md) and [JavaScript verification](research/rec088b_potter.js).
 
