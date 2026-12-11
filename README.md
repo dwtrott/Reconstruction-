@@ -191,6 +191,9 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-076B | Sekiya's 1887 wire model and missing time parameter | Station and artifact provenance crosswalk; conditional 40% common-scale error; exact geometry/tag-preserving time-warp obstruction and error-aware lower bounds |
 
 | REC-077 | Sobral eclipse vector erratum and radial reduction (1919–20) | 196 readings and 28 means visually checked; all 14 components and seven radial values reconcile after documented sign repair; conditional offset robustness |
+| REC-078 | FitzRoy-era storm-warning timing and scoring | 21 port-year rows, 661 reports; unique summary split and December control suggest timing-header shift; exact endpoint rank reversals; facsimile pending |
+
+See [REC-078 warning timing audit](research/REC-078-fitzroy-warning-timing.md) and [JavaScript verification](research/rec078_fitzroy.js).
 
 See [REC-077 eclipse erratum audit](research/REC-077-sobral-eclipse-erratum.md) and [executable verification](research/rec077_eclipse.js).
 
