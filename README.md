@@ -174,6 +174,10 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 
 | REC-069 | Faraday–Chance lighthouse focal calibration (1860–61) | Four focal targets cross-checked; exact geometric compression radii; reproduced historical horizon fractions and identified original notebook lead |
 
+| REC-070 | Pockels wave persistence and wetting controls (1891–1914) | Documented October reinterpretation; exact affine/hinge bounds on seven provisional means; 72 separated later angle comparisons; original scans pending |
+
+See [REC-070 wetting and correction audit](research/REC-070-pockels-wetting-controls.md) and [JavaScript verification](research/rec070_pockels.js).
+
 See [REC-069 lighthouse focal audit](research/REC-069-faraday-lighthouse-focus.md) and [JavaScript verification](research/rec069_faraday.js).
 
 See [REC-068 widow age audit](research/REC-068-rowntree-widow-age-bounds.md) and [JavaScript verification](research/rec068_rowntree.js).
