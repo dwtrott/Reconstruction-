@@ -201,6 +201,9 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-083 | Fizeau's moving-water fringe observations (1851–59) | 19 readings and deviations visually checked; 1851/1859 velocity discrepancy; 74,750,940 conditional label assignments and sharp mean-contrast bounds; original notes located |
 
 | REC-084 | Rayleigh's 1879 organ-pipe coupling | 23 readings facsimile-verified; all four joint means outside solo pitch hull, exact convex/odd-coupling repair radii; notebooks located |
+| REC-085 | Perrin–Chaudesaigues Brownian displacement (1909) | 24 cells checked against 1912 facsimile; known weighted erratum reproduced; two conditional formula-closure outliers, sharp affine repair bounds; histogram cohort mismatch and notebooks lead |
+
+See [REC-085 Brownian closure audit](research/REC-085-perrin-brownian-closure.md) and [exact Python verification](research/rec085_perrin.py).
 
 See [REC-084 organ-pipe coupling audit](research/REC-084-rayleigh-organ-pipe-coupling.md) and [exact JavaScript verification](research/rec084_rayleigh_pipes.js).
 
