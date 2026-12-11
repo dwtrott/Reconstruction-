@@ -190,6 +190,10 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 
 | REC-076B | Sekiya's 1887 wire model and missing time parameter | Station and artifact provenance crosswalk; conditional 40% common-scale error; exact geometry/tag-preserving time-warp obstruction and error-aware lower bounds |
 
+| REC-077 | Sobral eclipse vector erratum and radial reduction (1919–20) | 196 readings and 28 means visually checked; all 14 components and seven radial values reconcile after documented sign repair; conditional offset robustness |
+
+See [REC-077 eclipse erratum audit](research/REC-077-sobral-eclipse-erratum.md) and [executable verification](research/rec077_eclipse.js).
+
 See [REC-076B wire-clock audit](research/REC-076B-sekiya-wire-clock.md) and [JavaScript verification](research/rec076b_wire.js).
 
 See [REC-076 acceleration audit](research/REC-076-sekiya-derived-acceleration.md) and [JavaScript verification](research/rec076_sekiya.js).
