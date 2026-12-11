@@ -184,6 +184,10 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 
 | REC-074 | Krakatoa 1883 first pressure-wave circuits (1888 report) | 80 circuit rates and 37 matched stations; two digital errors verified; all rates match staged rounding; exact endpoint sensitivity bounds |
 
+| REC-075 | 1867 song provenance and missing repertoire | 136 entries coded from original contents; verified two-title index swap and printed cross-reference error; Bahamas textual parallel, tune unresolved |
+
+See [REC-075 song provenance audit](research/REC-075-slave-songs-provenance.md) and [JavaScript verification](research/rec075_slave_songs.js).
+
 See [REC-074 circuit rounding audit](research/REC-074-krakatoa-circuit-rounding.md) and [exact Python verification](research/rec074_krakatoa.py).
 
 See [REC-073 endpoint audit](research/REC-073-yerkes-dodson-endpoints.md) and [JavaScript verification](research/rec073_yerkes_dodson.js).
