@@ -188,6 +188,10 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 
 | REC-076 | Sekiya's 1885 seismogram summary and derived acceleration | 21 provisional numeric rows; two candidate transcription repairs, staged calculation audit, robust proxy reversal and exact periodic waveform nonidentifiability; traces pending |
 
+| REC-076B | Sekiya's 1887 wire model and missing time parameter | Station and artifact provenance crosswalk; conditional 40% common-scale error; exact geometry/tag-preserving time-warp obstruction and error-aware lower bounds |
+
+See [REC-076B wire-clock audit](research/REC-076B-sekiya-wire-clock.md) and [JavaScript verification](research/rec076b_wire.js).
+
 See [REC-076 acceleration audit](research/REC-076-sekiya-derived-acceleration.md) and [JavaScript verification](research/rec076_sekiya.js).
 
 See [REC-075 song provenance audit](research/REC-075-slave-songs-provenance.md) and [JavaScript verification](research/rec075_slave_songs.js).
