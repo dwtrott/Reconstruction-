@@ -224,6 +224,7 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-103B | Newton's air-ring to soap-bubble angular-law transfer | 20 rows cross-checked; air correction compatible, water nonidentifying; grazing endpoint sensitivity and 85-degree witness conflict |
 | REC-104 | Aitken's atmospheric dust counts (1888–1902 witnesses) | Five unit pairs reconciled; seven textual witnesses, outdoor contrast reversal and sharp conditional retention bound; facsimiles pending |
 | REC-105 | Joly's sodium clock and Clarke's river ledger (1899–1916) | Textual-witness pilot; corrected 89.3 Myr historical result reproduced; unique 100-million-ton flux repair conditional on table totals; facsimiles pending |
+| REC-106 | Challenger Station 225 depth and instrument provenance (1875–95) | Four primary pages visually checked; 100-fathom cast difference, sharp conditional error bounds, thermometer failure and surface/deposit channel separation |
 
 See [REC-104 Aitken dust-count transmission audit](research/REC-104-aitken-dust-transmission.md) and [JavaScript verification](research/rec104_aitken.js).
 
@@ -548,6 +549,8 @@ See [REC-001C endpoint audit](research/REC-001C-verbascum-endpoints.md) and [rep
 See [REC-001D Primula audit](research/REC-001D-primula1864.md) and [reproducible calculations](research/rec001_primula1864.js).
 
 See [REC-105 sodium-clock audit](research/REC-105-joly-sodium-clock.md) and [JavaScript verification](research/rec105_joly.js).
+
+See [REC-106 station-depth provenance](research/REC-106-challenger-station225.md) and [exact Python verification](research/rec106_challenger.py).
 
 ## Research policy
 
