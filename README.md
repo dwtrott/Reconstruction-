@@ -209,8 +209,11 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-089 | Hubble's 1929 luminosity checks and distance provenance | 46 rows facsimile-checked; 20/21 nominal distance closures; NGC 404 and Virgo cohort sensitivity; AM/GM dependence and absolute-scale invariance |
 | REC-090 | Blondlot's 1904 N-ray wavelength claims | 16 wavelength cells cross-checked across textual witnesses; sharp per-grating error floor; conditional common-weight reconstruction; facsimile pending |
 | REC-091 | Austen's cancelled Persuasion ending | Six facsimiles checked; anchored reading order, 52 unit inversions, dialogue retention and patch-layer comparison |
+| REC-092 | Nellie Bly's circumnavigation ledger (1890) | 13 rows close exactly; speed summaries incompatible; timing certificate reconciled; two provisional date repairs |
 
 See [REC-088 table transmission audit](research/REC-088-dulong-petit-transmission.md) and [exact Python verification](research/rec088_dulong.py).
+
+See [REC-092 travel ledger audit](research/REC-092-bly-travel-ledger.md) and [executable verification](research/rec092_bly.js).
 
 See [REC-091 manuscript reading-order audit](research/REC-091-austen-reading-order.md) and [executable verification](research/rec091_austen.js).
 
