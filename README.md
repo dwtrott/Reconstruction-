@@ -210,6 +210,9 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-090 | Blondlot's 1904 N-ray wavelength claims | 16 wavelength cells cross-checked across textual witnesses; sharp per-grating error floor; conditional common-weight reconstruction; facsimile pending |
 | REC-091 | Austen's cancelled Persuasion ending | Six facsimiles checked; anchored reading order, 52 unit inversions, dialogue retention and patch-layer comparison |
 | REC-092 | Nellie Bly's circumnavigation ledger (1890) | 13 rows close exactly; speed summaries incompatible; timing certificate reconciled; two provisional date repairs |
+| REC-093 | Muybridge's 1887 horse motion timing | 52 plates facsimile-transcribed; synchronous view counts, seven missing clocks, double-gap reconstruction and sharp uniform-grid error |
+
+See [REC-093 time-axis audit](research/REC-093-muybridge-time-axis.md) and [executable verification](research/rec093_muybridge.js).
 
 See [REC-088 table transmission audit](research/REC-088-dulong-petit-transmission.md) and [exact Python verification](research/rec088_dulong.py).
 
