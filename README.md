@@ -214,6 +214,9 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-094 | Thoreau's Walden ledger revisions (1846–54) | 41 item entries reconcile; $5.50 balance change decomposes into $1 arithmetic correction and $4.50 noncash credit; two textual variants; images pending |
 | REC-095 | Titanic clearance and 1912 inquiry crosswalk | Three report vectors reconciled; two digital count errors; sharp six-label clearance bound and conditional 51/66 record-edit bounds; roster pending |
 | REC-096 | Great Exhibition attendance ledgers (1851) | Five monthly counts verified; October excess 137870; cross-month overlap hypothesis residual 18; later headline gap 24791 unresolved |
+| REC-097 | Champollion's 1822 cartouche transfer | Three name sequences; 6/9 Alexander units transfer from first two; 12-to-15 unit count verified; demotic constraint and ambiguity audit |
+
+See [REC-097 cartouche transfer audit](research/REC-097-champollion-cartouche-transfer.md) and [executable verification](research/rec097_cartouches.js).
 
 See [REC-096 attendance ledger audit](research/REC-096-exhibition-attendance-ledger.md) and [executable verification](research/rec096_exhibition.js).
 
