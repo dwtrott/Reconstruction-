@@ -213,6 +213,9 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-093 | Muybridge's 1887 horse motion timing | 52 plates facsimile-transcribed; synchronous view counts, seven missing clocks, double-gap reconstruction and sharp uniform-grid error |
 | REC-094 | Thoreau's Walden ledger revisions (1846–54) | 41 item entries reconcile; $5.50 balance change decomposes into $1 arithmetic correction and $4.50 noncash credit; two textual variants; images pending |
 | REC-095 | Titanic clearance and 1912 inquiry crosswalk | Three report vectors reconciled; two digital count errors; sharp six-label clearance bound and conditional 51/66 record-edit bounds; roster pending |
+| REC-096 | Great Exhibition attendance ledgers (1851) | Five monthly counts verified; October excess 137870; cross-month overlap hypothesis residual 18; later headline gap 24791 unresolved |
+
+See [REC-096 attendance ledger audit](research/REC-096-exhibition-attendance-ledger.md) and [executable verification](research/rec096_exhibition.js).
 
 See [REC-095 clearance crosswalk](research/REC-095-titanic-clearance-crosswalk.md) and [executable verification](research/rec095_titanic.js).
 
