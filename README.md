@@ -218,6 +218,9 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-098 | Binet–Courtier pneumatic piano recorder (1894–95) | Source-led pilot; shared-channel chord ambiguity, unknown bandwidth and dual-ended timing; original trace digitization pending |
 | REC-099 | Arrhenius's 1896 cloud-factor aggregation | 13 bands facsimile-checked; one convex-mixture obstruction, exact rounding interval and propagated 9% contrast; conditional repair gives 7.5% |
 | REC-100 | Julia Lathrop's Dunning infirmary population records | Two synopsis readings corrected provisionally; 11/12 monthly rows close; peak/trough robust to all five single-cell repairs; facsimile pending |
+| REC-101 | Wilson and Audubon passenger-pigeon flock estimates | Four arithmetic outputs reproduce; 35-million secondary quote discrepancy; passage-count nonidentification; original images pending |
+
+See [REC-101 passenger-pigeon flux audit](research/REC-101-passenger-pigeon-flux.md) and [JavaScript verification](research/rec101_pigeon.js).
 
 See [REC-100 infirmary count audit](research/REC-100-lathrop-infirmary-counts.md) and [JavaScript verification](research/rec100_lathrop.js).
 
