@@ -221,11 +221,14 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-101 | Wilson and Audubon passenger-pigeon flock estimates | Four arithmetic outputs reproduce; 35-million secondary quote discrepancy; passage-count nonidentification; original images pending |
 | REC-102 | Nettie Stevens's 1905–06 beetle chromosome evidence | 42-species footnote reconciled; five female-cell comparisons; family weighting and causal ambiguity |
 | REC-103 | Newton's thin-film thickness table (1704–1730) | 33 rows audited; two-channel blue anomaly and cross-edition variants; facsimile verification open |
+| REC-103B | Newton's air-ring to soap-bubble angular-law transfer | 20 rows cross-checked; air correction compatible, water nonidentifying; grazing endpoint sensitivity and 85-degree witness conflict |
 | REC-104 | Aitken's atmospheric dust counts (1888–1902 witnesses) | Five unit pairs reconciled; seven textual witnesses, outdoor contrast reversal and sharp conditional retention bound; facsimiles pending |
 
 See [REC-104 Aitken dust-count transmission audit](research/REC-104-aitken-dust-transmission.md) and [JavaScript verification](research/rec104_aitken.js).
 
 See [REC-103 Newton thin-film witness audit](research/REC-103-newton-thin-film-witnesses.md) and [exact Python verification](research/rec103_newton.py).
+
+See [REC-103B angular-law transfer audit](research/REC-103B-newton-angular-transfer.md) and [JavaScript verification](research/rec103b_newton_angles.js).
 
 See [REC-102 Stevens evidence-coverage audit](research/REC-102-stevens-evidence-coverage.md) and [JavaScript verification](research/rec102_stevens.js).
 
