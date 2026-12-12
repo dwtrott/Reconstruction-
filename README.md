@@ -215,6 +215,9 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-095 | Titanic clearance and 1912 inquiry crosswalk | Three report vectors reconciled; two digital count errors; sharp six-label clearance bound and conditional 51/66 record-edit bounds; roster pending |
 | REC-096 | Great Exhibition attendance ledgers (1851) | Five monthly counts verified; October excess 137870; cross-month overlap hypothesis residual 18; later headline gap 24791 unresolved |
 | REC-097 | Champollion's 1822 cartouche transfer | Three name sequences; 6/9 Alexander units transfer from first two; 12-to-15 unit count verified; demotic constraint and ambiguity audit |
+| REC-098 | Binet–Courtier pneumatic piano recorder (1894–95) | Source-led pilot; shared-channel chord ambiguity, unknown bandwidth and dual-ended timing; original trace digitization pending |
+
+See [REC-098 recorder audit](research/REC-098-binet-piano-recorder.md) and [Python verification](research/rec098_binet.py).
 
 See [REC-097 cartouche transfer audit](research/REC-097-champollion-cartouche-transfer.md) and [executable verification](research/rec097_cartouches.js).
 
