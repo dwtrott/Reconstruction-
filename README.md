@@ -220,6 +220,9 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-100 | Julia Lathrop's Dunning infirmary population records | Two synopsis readings corrected provisionally; 11/12 monthly rows close; peak/trough robust to all five single-cell repairs; facsimile pending |
 | REC-101 | Wilson and Audubon passenger-pigeon flock estimates | Four arithmetic outputs reproduce; 35-million secondary quote discrepancy; passage-count nonidentification; original images pending |
 | REC-102 | Nettie Stevens's 1905–06 beetle chromosome evidence | 42-species footnote reconciled; five female-cell comparisons; family weighting and causal ambiguity |
+| REC-103 | Newton's thin-film thickness table (1704–1730) | 33 rows audited; two-channel blue anomaly and cross-edition variants; facsimile verification open |
+
+See [REC-103 Newton thin-film witness audit](research/REC-103-newton-thin-film-witnesses.md) and [exact Python verification](research/rec103_newton.py).
 
 See [REC-102 Stevens evidence-coverage audit](research/REC-102-stevens-evidence-coverage.md) and [JavaScript verification](research/rec102_stevens.js).
 
