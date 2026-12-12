@@ -223,6 +223,7 @@ An evidence-led research project to recover neglected, incomplete, or inaccessib
 | REC-103 | Newton's thin-film thickness table (1704–1730) | 33 rows audited; two-channel blue anomaly and cross-edition variants; facsimile verification open |
 | REC-103B | Newton's air-ring to soap-bubble angular-law transfer | 20 rows cross-checked; air correction compatible, water nonidentifying; grazing endpoint sensitivity and 85-degree witness conflict |
 | REC-104 | Aitken's atmospheric dust counts (1888–1902 witnesses) | Five unit pairs reconciled; seven textual witnesses, outdoor contrast reversal and sharp conditional retention bound; facsimiles pending |
+| REC-105 | Joly's sodium clock and Clarke's river ledger (1899–1916) | Textual-witness pilot; corrected 89.3 Myr historical result reproduced; unique 100-million-ton flux repair conditional on table totals; facsimiles pending |
 
 See [REC-104 Aitken dust-count transmission audit](research/REC-104-aitken-dust-transmission.md) and [JavaScript verification](research/rec104_aitken.js).
 
@@ -545,6 +546,8 @@ See [REC-001B archival data audit](research/REC-001B-primrose-replication.md) an
 See [REC-001C endpoint audit](research/REC-001C-verbascum-endpoints.md) and [reproducible calculations](research/rec001_verbascum.js).
 
 See [REC-001D Primula audit](research/REC-001D-primula1864.md) and [reproducible calculations](research/rec001_primula1864.js).
+
+See [REC-105 sodium-clock audit](research/REC-105-joly-sodium-clock.md) and [JavaScript verification](research/rec105_joly.js).
 
 ## Research policy
 
